@@ -6,9 +6,9 @@ This folder contains the Hostinger-ready static web build (`HTML5` + `CSS3` + `V
 
 This repository includes `vercel.json` configured with `"outputDirectory": "public_html"` so Vercel serves the static site automatically with zero build step.
 
-1. Push this repository to GitHub (e.g., `namma-bhoomi-properties`):
+1. Push this repository to GitHub (`realestate`):
    ```bash
-   git remote add origin https://github.com/Utsavthesiya146/namma-bhoomi-properties.git
+   git remote add origin https://github.com/Utsavthesiya146/realestate.git
    git branch -M main
    git push -u origin main
    ```
