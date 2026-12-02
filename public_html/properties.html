@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Properties | Namma Bhoomi Properties — Bengaluru Listings</title>
+  <meta name="description" content="Search verified homes for sale, luxury villas, apartments, commercial properties, and residential plots in Bengaluru by Namma Bhoomi Properties." />
+  <link rel="icon" type="image/jpeg" sizes="32x32" href="assets/images/favicon-32.jpg" />
+  <link rel="apple-touch-icon" href="assets/images/favicon-192.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="global-header"></div>
+
+  <main>
+    <section class="page-banner">
+      <div class="container page-banner-inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a> <span>/</span> <span class="current">Properties</span>
+        </nav>
+        <h1>Property Listings</h1>
+        <p>Filter residential homes, apartments, commercial spaces, and BDA/BBMP-aligned plots across Laggere and Bengaluru.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="beyot-search-box" style="margin-bottom:34px">
+          <div class="search-status-tabs" id="archive-status-tabs">
+            <button type="button" class="search-status-tab active" data-status="All">All Status</button>
+            <button type="button" class="search-status-tab" data-status="For Sale">For Sale</button>
+            <button type="button" class="search-status-tab" data-status="For Rent">For Rent</button>
+            <button type="button" class="search-status-tab" data-status="Commercial">Commercial</button>
+          </div>
+          <form id="archive-filter-form" class="search-form-grid">
+            <div class="form-field">
+              <label for="filter-q">Keyword / Locality</label>
+              <input id="filter-q" type="text" class="form-control" placeholder="Search Laggere, Rajajinagar, Villa..." />
+            </div>
+            <div class="form-field">
+              <label for="filter-category">Category</label>
+              <select id="filter-category" class="form-control">
+                <option value="All">All Categories</option>
+                <option value="Residential">Residential Homes</option>
+                <option value="Apartment">Apartments</option>
+                <option value="Commercial">Commercial</option>
+                <option value="Plot">Plots &amp; Layouts</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="filter-budget">Max Price</label>
+              <select id="filter-budget" class="form-control">
+                <option value="All">Any Price</option>
+                <option value="5000000">Up to ₹ 50 Lakhs</option>
+                <option value="10000000">Up to ₹ 1 Crore</option>
+                <option value="15000000">Up to ₹ 1.5 Crore</option>
+                <option value="25000000">Up to ₹ 2.5 Crore</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="filter-sort">Sort Order</label>
+              <select id="filter-sort" class="form-control">
+                <option value="featured">Featured First</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary" style="height:44px">Apply</button>
+          </form>
+        </div>
+
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:24px">
+          <div id="archive-count" style="font-weight:600;color:var(--beyot-dark)">Loading properties...</div>
+          <div style="display:flex;gap:8px">
+            <button type="button" id="view-grid-btn" class="btn btn-outline btn-sm">Grid View</button>
+            <button type="button" id="view-list-btn" class="btn btn-dark btn-sm">List View</button>
+          </div>
+        </div>
+
+        <div class="properties-grid" id="archive-properties-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="global-footer"></div>
+  <script src="js/site-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
+

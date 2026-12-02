@@ -1,0 +1,29 @@
+# Namma Bhoomi Properties — Hostinger public_html Configuration
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Clean URL support for migrated WordPress routes on Hostinger
+  RewriteRule ^about-us/?$ about-us.html [L,NC]
+  RewriteRule ^services/?$ services.html [L,NC]
+  RewriteRule ^team/?$ team.html [L,NC]
+  RewriteRule ^gallery/?$ gallery.html [L,NC]
+  RewriteRule ^contact-us/?$ contact-us.html [L,NC]
+  RewriteRule ^properties/?$ properties.html [L,NC]
+  RewriteRule ^submit-property/?$ submit-property.html [L,NC]
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css application/javascript application/json image/svg+xml
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType image/png "access plus 1 month"
+  ExpiresByType text/css "access plus 1 week"
+  ExpiresByType application/javascript "access plus 1 week"
+</IfModule>
+

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery | Namma Bhoomi Properties — Portfolio Showcase</title>
+  <meta name="description" content="Explore residential villas, gated apartments, commercial towers, and plotted layouts showcased by Namma Bhoomi Properties in Bengaluru." />
+  <link rel="icon" type="image/jpeg" sizes="32x32" href="assets/images/favicon-32.jpg" />
+  <link rel="apple-touch-icon" href="assets/images/favicon-192.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="global-header"></div>
+
+  <main>
+    <section class="page-banner">
+      <div class="container page-banner-inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a> <span>/</span> <span class="current">Gallery</span>
+        </nav>
+        <h1>Property Gallery</h1>
+        <p>Visual showcase of independent villas, gated apartments, residential layouts, and commercial projects across Bengaluru.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-tabs" id="gallery-filters">
+          <button type="button" class="filter-tab-btn active" data-cat="All">All Projects</button>
+          <button type="button" class="filter-tab-btn" data-cat="Residential">Residential Homes &amp; Villas</button>
+          <button type="button" class="filter-tab-btn" data-cat="Commercial">Commercial Spaces</button>
+          <button type="button" class="filter-tab-btn" data-cat="Plots">Plots &amp; Layouts</button>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <div class="lightbox-modal" id="lightbox-modal" role="dialog" aria-modal="true" aria-label="Image Preview">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close preview">&times;</button>
+      <div class="lightbox-content">
+        <img id="lightbox-img" src="" alt="" />
+        <p id="lightbox-caption" style="color:#ffffff;font-family:var(--font-heading);font-size:16px"></p>
+      </div>
+    </div>
+  </main>
+
+  <div id="global-footer"></div>
+  <script src="js/site-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
+

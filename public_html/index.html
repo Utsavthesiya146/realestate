@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Namma Bhoomi Properties | Real Estate &amp; Property Services in Bengaluru</title>
+  <meta name="description" content="Namma Bhoomi Properties — Trusted real estate advisory in Laggere, Bengaluru. Homes for sale, commercial properties, list your property, and free property appraisals." />
+  <link rel="icon" type="image/jpeg" sizes="32x32" href="assets/images/favicon-32.jpg" />
+  <link rel="apple-touch-icon" href="assets/images/favicon-192.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="global-header"></div>
+
+  <main>
+    <!-- Beyot Full-Width Hero Property Slider -->
+    <section class="hero-slider" id="hero-slider" aria-label="Featured Showcase"></section>
+
+    <!-- Beyot Advanced Search Tabs -->
+    <section class="beyot-search-wrap" aria-label="Property Search">
+      <div class="container">
+        <div class="beyot-search-box">
+          <div class="search-status-tabs" id="home-search-tabs">
+            <button type="button" class="search-status-tab active" data-status="All">All Properties</button>
+            <button type="button" class="search-status-tab" data-status="For Sale">For Sale</button>
+            <button type="button" class="search-status-tab" data-status="For Rent">For Rent</button>
+            <button type="button" class="search-status-tab" data-status="Commercial">Commercial</button>
+          </div>
+          <form id="home-search-form" class="search-form-grid">
+            <div class="form-field">
+              <label for="home-q">Keyword or Locality</label>
+              <input id="home-q" type="text" class="form-control" placeholder="e.g., Laggere, Rajajinagar, Villa..." />
+            </div>
+            <div class="form-field">
+              <label for="home-type">Property Type</label>
+              <select id="home-type" class="form-control">
+                <option value="All">All Types</option>
+                <option value="Residential">Residential Homes</option>
+                <option value="Apartment">Apartments &amp; Flats</option>
+                <option value="Commercial">Commercial Properties</option>
+                <option value="Plot">Plots &amp; Sites</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="home-budget">Max Budget</label>
+              <select id="home-budget" class="form-control">
+                <option value="All">Any Budget</option>
+                <option value="5000000">Up to ₹ 50 Lakhs</option>
+                <option value="10000000">Up to ₹ 1 Crore</option>
+                <option value="15000000">Up to ₹ 1.5 Crore</option>
+                <option value="25000000">Up to ₹ 2.5 Crore</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="home-city">City</label>
+              <input id="home-city" type="text" class="form-control" value="Bengaluru, Karnataka" readonly />
+            </div>
+            <button type="submit" class="btn btn-primary" style="height:44px">Search</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Real Estate Services (Migrated & Highlighted) -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="beyot-heading">
+          <div>
+            <span class="beyot-heading-kicker">What We Deliver</span>
+            <h2>Our Real Estate Services</h2>
+            <p class="beyot-heading-sub">
+              Comprehensive residential, commercial, listing, and valuation services across Laggere and Bengaluru — built around transparency and zero hidden fees.
+            </p>
+          </div>
+          <a href="services.html" class="btn btn-outline btn-sm">Explore All Services</a>
+        </div>
+        <div class="services-grid" id="home-services-grid"></div>
+      </div>
+    </section>
+
+    <!-- Beyot Featured & Recent Listings -->
+    <section class="section section-alt" id="listings">
+      <div class="container">
+        <div class="beyot-heading">
+          <div>
+            <span class="beyot-heading-kicker">Curated Portfolio</span>
+            <h2>Recent &amp; Featured Properties</h2>
+            <p class="beyot-heading-sub">
+              Browse verified independent houses, apartments, residential layouts, and commercial spaces in prime Bengaluru corridors.
+            </p>
+          </div>
+          <a href="properties.html" class="btn btn-primary btn-sm">View All Listings</a>
+        </div>
+        <div class="properties-grid" id="home-properties-grid"></div>
+      </div>
+    </section>
+
+    <!-- Explore Property Categories (Beyot .ere-property-type) -->
+    <section class="section">
+      <div class="container">
+        <div class="beyot-heading centered">
+          <span class="beyot-heading-kicker">Browse By Category</span>
+          <h2>Explore Property Types</h2>
+          <p class="beyot-heading-sub">Find the exact residential or commercial asset class that aligns with your goals.</p>
+        </div>
+        <div class="property-types-grid" id="home-property-types"></div>
+      </div>
+    </section>
+
+    <!-- Trust Pillars + Interactive Beyot Mortgage / EMI Calculator -->
+    <section class="section section-navy">
+      <div class="container calculator-split">
+        <div>
+          <div class="beyot-heading" style="margin-bottom:20px">
+            <div>
+              <span class="beyot-heading-kicker">Why Namma Bhoomi</span>
+              <h2>A Real Estate Partner You Can Trust</h2>
+              <p class="beyot-heading-sub">
+                From transparent guidance and free property appraisals to verified listings with zero hidden fees, every step is built for peace of mind.
+              </p>
+            </div>
+          </div>
+          <div class="trust-grid" id="home-trust-grid"></div>
+        </div>
+        <div class="emi-card">
+          <h3>Mortgage / EMI Calculator</h3>
+          <p class="emi-card-sub">Plan your Bengaluru property purchase comfortably with instant monthly estimates.</p>
+          <form id="emi-form" class="emi-form">
+            <div class="form-field">
+              <label for="emi-price">Property Value (₹)</label>
+              <input id="emi-price" type="number" class="form-control" value="8500000" min="100000" step="50000" />
+            </div>
+            <div class="form-field">
+              <label for="emi-down">Down Payment (%)</label>
+              <input id="emi-down" type="number" class="form-control" value="20" min="5" max="90" />
+            </div>
+            <div class="form-grid-2">
+              <div class="form-field">
+                <label for="emi-years">Loan Term (Years)</label>
+                <input id="emi-years" type="number" class="form-control" value="20" min="1" max="30" />
+              </div>
+              <div class="form-field">
+                <label for="emi-rate">Interest Rate (%)</label>
+                <input id="emi-rate" type="number" class="form-control" value="8.5" min="1" max="20" step="0.1" />
+              </div>
+            </div>
+            <button type="submit" class="btn btn-dark">Calculate Monthly EMI</button>
+          </form>
+          <div class="emi-result-box">
+            <div>
+              <div class="emi-result-label">Estimated Monthly EMI</div>
+              <div class="emi-result-value" id="emi-monthly-output">₹ 59,012 / mo</div>
+              <div style="font-size:12px;color:var(--beyot-muted)" id="emi-loan-output">Loan Amount: ₹ 68,00,000</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-Step Value Showcase (Migrated from Original Site) -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="beyot-heading centered">
+          <span class="beyot-heading-kicker">Seamless Journey</span>
+          <h2>How We Help You Succeed</h2>
+          <p class="beyot-heading-sub">Whether buying, selling, or appraising property in Bengaluru, our three-step process keeps everything clear.</p>
+        </div>
+        <div class="pillars-grid" id="home-pillars-grid"></div>
+      </div>
+    </section>
+
+    <!-- Expert Consultants / Team -->
+    <section class="section">
+      <div class="container">
+        <div class="beyot-heading">
+          <div>
+            <span class="beyot-heading-kicker">Dedicated Advisors</span>
+            <h2>Meet Our Property Consultants</h2>
+            <p class="beyot-heading-sub">Experienced local specialists ready to help you inspect, value, buy, or sell with confidence.</p>
+          </div>
+          <a href="team.html" class="btn btn-outline btn-sm">Meet Full Team</a>
+        </div>
+        <div class="agents-grid" id="home-agents-grid"></div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="beyot-heading centered">
+          <span class="beyot-heading-kicker">Client Feedback</span>
+          <h2>What Our Clients Say</h2>
+        </div>
+        <div class="testimonials-grid" id="home-testimonials-grid"></div>
+      </div>
+    </section>
+
+    <!-- Contact Consultant CTA Banner -->
+    <section class="cta-banner" style="background-image:url('assets/images/appraisal-banner.jpg')">
+      <div class="container cta-banner-inner">
+        <div>
+          <h2>Contact a Marketing Consultant Today!</h2>
+          <p>Call <strong>+91-98459-45381</strong> or email <strong>info@nammabhoomiproperties.com</strong> — or visit Mohan Kumar RA at #36 Mathru Nilaya, Rajiv Gandhi Nagara, Laggere, Bangalore - 560 058.</p>
+        </div>
+        <div class="cta-banner-actions">
+          <a href="submit-property.html" class="btn btn-primary">Register / List Property</a>
+          <a href="contact-us.html" class="btn btn-outline-white">Contact Us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="global-footer"></div>
+  <script src="js/site-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
+
