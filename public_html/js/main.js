@@ -49,8 +49,9 @@
   }
 
   function currentPageName() {
-    const seg = window.location.pathname.split('/').pop() || 'index.html';
-    return seg === '' ? 'index.html' : seg.toLowerCase();
+    const cleanPath = window.location.pathname.replace(/\/+$/, '');
+    const seg = (cleanPath.split('/').pop() || 'index.html').toLowerCase();
+    return seg.endsWith('.html') ? seg : `${seg}.html`;
   }
 
   function renderGlobalChrome() {
@@ -76,7 +77,10 @@
         .join('');
 
       const mobileLinksHtml = navItems
-        .map(item => `<li><a href="${item.href}" class="${page === item.href ? 'active' : ''}">${item.label}</a></li>`)
+        .map(item => {
+          const isActive = page === item.href || (page === 'property-details.html' && item.href === 'properties.html');
+          return `<li><a href="${item.href}" class="${isActive ? 'active' : ''}">${item.label}</a></li>`;
+        })
         .join('');
 
       topBarHost.innerHTML = `
