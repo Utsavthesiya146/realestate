@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin CMS Panel | Namma Bhoomi Properties</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" type="image/jpeg" sizes="32x32" href="assets/images/favicon-32.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/admin.css" />
+</head>
+<body class="admin-body">
+
+  <!-- Login View -->
+  <section id="admin-login-screen" class="admin-login-wrap">
+    <div class="admin-login-card">
+      <div class="admin-login-brand">
+        <img src="assets/images/logo.jpg" alt="Namma Bhoomi Properties" />
+        <div>
+          <h2 style="font-size:20px;margin:0">Namma Bhoomi Admin</h2>
+          <span style="font-size:12px;color:var(--beyot-muted)">Complete Website Content &amp; Lead Manager</span>
+        </div>
+      </div>
+
+      <form id="admin-login-form" class="emi-form">
+        <div class="form-field">
+          <label for="admin-email">Admin Email</label>
+          <input id="admin-email" type="email" class="form-control" required placeholder="admin@nammabhoomiproperties.com" />
+        </div>
+        <div class="form-field">
+          <label for="admin-pass">Password</label>
+          <input id="admin-pass" type="password" class="form-control" required placeholder="Enter admin password" />
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%">Sign In to Admin Panel</button>
+        <div id="admin-login-error" class="admin-error">Invalid email or password. Please check your credentials.</div>
+      </form>
+
+      <div class="admin-demo-hint">
+        <strong>Default Access:</strong><br />
+        Email: <code>admin@nammabhoomiproperties.com</code><br />
+        Password: <code>NammaAdmin@2026</code>
+        <div style="margin-top:8px">
+          <button type="button" id="fill-demo-creds" class="btn btn-outline btn-xs">Auto-Fill Credentials</button>
+          <a href="index.html" class="btn btn-dark btn-xs" style="margin-left:6px">Back to Website</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Admin Dashboard Shell -->
+  <div id="admin-shell" class="admin-shell">
+    <aside class="admin-sidebar">
+      <div class="admin-sidebar-head">
+        <img src="assets/images/logo.jpg" alt="Logo" />
+        <div>
+          <div style="font-family:var(--font-heading);font-weight:700;font-size:14.5px">NAMMA BHOOMI</div>
+          <div style="font-size:11px;color:var(--beyot-amber);letter-spacing:0.08em">CMS ADMIN PANEL</div>
+        </div>
+      </div>
+
+      <nav class="admin-nav" id="admin-nav">
+        <button type="button" class="admin-nav-btn active" data-tab="overview">Dashboard Overview</button>
+        <button type="button" class="admin-nav-btn" data-tab="company">Company &amp; Social Media</button>
+        <button type="button" class="admin-nav-btn" data-tab="hero">Hero Slider <span class="admin-nav-pill" id="cnt-hero">0</span></button>
+        <button type="button" class="admin-nav-btn" data-tab="services">Services <span class="admin-nav-pill" id="cnt-services">0</span></button>
+        <button type="button" class="admin-nav-btn" data-tab="properties">Properties <span class="admin-nav-pill" id="cnt-properties">0</span></button>
+        <button type="button" class="admin-nav-btn" data-tab="agents">Team / Agents <span class="admin-nav-pill" id="cnt-agents">0</span></button>
+        <button type="button" class="admin-nav-btn" data-tab="gallery">Gallery <span class="admin-nav-pill" id="cnt-gallery">0</span></button>
+        <button type="button" class="admin-nav-btn" data-tab="guides">Owner Guides <span class="admin-nav-pill" id="cnt-guides">0</span></button>
+        <button type="button" class="admin-nav-btn" data-tab="testimonials">Testimonials <span class="admin-nav-pill" id="cnt-testimonials">0</span></button>
+        <button type="button" class="admin-nav-btn" data-tab="faqs">FAQs <span class="admin-nav-pill" id="cnt-faqs">0</span></button>
+        <button type="button" class="admin-nav-btn" data-tab="inquiries">Inquiries &amp; Leads <span class="admin-nav-pill" id="cnt-inquiries">0</span></button>
+      </nav>
+
+      <div class="admin-sidebar-foot">
+        <a href="index.html" target="_blank" rel="noopener" class="btn btn-primary btn-sm" style="width:100%">Preview Live Site</a>
+        <button type="button" id="admin-logout-btn" class="btn btn-outline-white btn-sm" style="width:100%">Logout</button>
+      </div>
+    </aside>
+
+    <div class="admin-main">
+      <header class="admin-topbar">
+        <div>
+          <h1 id="admin-page-title" style="font-size:20px;margin:0">Dashboard Overview</h1>
+          <span style="font-size:12.5px;color:var(--beyot-muted)">Manage every section, service, listing, social link &amp; inquiry</span>
+        </div>
+        <div class="admin-topbar-actions">
+          <button type="button" id="download-site-data-btn" class="btn btn-primary btn-sm">Download site-data.js</button>
+          <button type="button" id="export-json-btn" class="btn btn-dark btn-sm">Export JSON</button>
+          <label class="btn btn-outline btn-sm" style="margin:0;cursor:pointer">
+            Import JSON <input type="file" id="import-json-input" accept=".json" style="display:none" />
+          </label>
+          <button type="button" id="reset-defaults-btn" class="btn btn-danger btn-sm">Reset Defaults</button>
+        </div>
+      </header>
+
+      <div class="admin-content">
+        <div class="admin-notice">
+          <span>
+            <strong>Live CMS Storage + Permanent Publish:</strong> Edits save immediately for live preview in this browser. To publish changes permanently to all visitors on <strong>Vercel / Hostinger</strong>, click <strong>Download site-data.js</strong> and replace <code>public_html/js/site-data.js</code>.
+          </span>
+        </div>
+
+        <div id="admin-tab-body"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Reusable Admin Edit Modal -->
+  <div id="admin-modal" class="modal-backdrop">
+    <div class="modal-dialog" style="max-width:680px">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px">
+        <h3 id="admin-modal-title" style="margin:0">Edit Item</h3>
+        <button type="button" id="admin-modal-close" class="btn btn-dark btn-xs">Close</button>
+      </div>
+      <form id="admin-modal-form" class="emi-form"></form>
+    </div>
+  </div>
+
+  <div id="admin-toast" class="admin-toast">Saved successfully!</div>
+
+  <script src="js/site-data.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

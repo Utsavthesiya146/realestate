@@ -33,8 +33,25 @@
     arrowRight: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>',
     chevronDown: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg>',
     whatsapp: '<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12.03 2a10 10 0 0 0-8.57 15.16L2 22l5-1.31A10 10 0 1 0 12.03 2Zm5.8 14.12c-.24.68-1.42 1.3-1.97 1.38-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.73-.64-3.04-1.31-5.02-4.38-5.17-4.58-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.27-.3.6-.38.8-.38h.58c.18 0 .43-.07.67.51.25.6.85 2.08.92 2.23.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.3.31-.13.61.18.3.78 1.29 1.67 2.09 1.15 1.02 2.11 1.34 2.41 1.49.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.22.58.35.07.12.07.72-.17 1.4Z"/></svg>',
-    chevronUp: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m18 15-6-6-6 6"/></svg>'
+    chevronUp: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m18 15-6-6-6 6"/></svg>',
+    facebook: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>',
+    instagram: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="20" x="2" y="2" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>',
+    twitter: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4l16 16M20 4 4 20"/></svg>',
+    youtube: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>',
+    linkedin: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>'
   };
+
+  function buildSocialHtml(itemClass) {
+    const s = (DATA.company && DATA.company.socials) || {};
+    const items = [
+      { key: 'facebook', label: 'Facebook', url: s.facebook },
+      { key: 'instagram', label: 'Instagram', url: s.instagram },
+      { key: 'twitter', label: 'X (Twitter)', url: s.twitter },
+      { key: 'youtube', label: 'YouTube', url: s.youtube },
+      { key: 'linkedin', label: 'LinkedIn', url: s.linkedin }
+    ].filter(i => i.url);
+    return items.map(i => `<a href="${i.url}" target="_blank" rel="noopener" class="${itemClass}" aria-label="${i.label}" title="${i.label}">${ICONS[i.key]}</a>`).join('');
+  }
 
   function getStoredIds(key) {
     try { return JSON.parse(localStorage.getItem(key) || '[]'); }
@@ -116,10 +133,12 @@
               <span class="top-bar-item">${ICONS.pin}<span>Laggere, Bengaluru 560058</span></span>
             </div>
             <div class="top-bar-actions">
+              <div class="topbar-socials">${buildSocialHtml('')}</div>
               <a href="properties.html?favorites=1" class="top-bar-link" id="fav-header-link">
                 ${ICONS.heart} <span>Saved</span> <span class="badge-count" id="fav-count-badge">${favCount}</span>
               </a>
               <a href="submit-property.html" class="top-bar-link">List Property</a>
+              <a href="admin.html" class="top-bar-link" style="color:var(--beyot-amber)">Admin</a>
             </div>
           </div>
         </div>
@@ -180,6 +199,7 @@
               <p style="color:#C1C5DB;line-height:1.7">
                 We build homes the way we would build our own, verify clear titles for buyers &amp; investors, and look after properties long after handover across Bengaluru.
               </p>
+              <div class="social-links">${buildSocialHtml('social-icon-btn')}</div>
             </div>
             <div>
               <h4 class="footer-widget-title">Explore</h4>
@@ -191,6 +211,7 @@
                 <li><a href="team.html">Our Team</a></li>
                 <li><a href="gallery.html">Gallery</a></li>
                 <li><a href="contact-us.html">Contact Us</a></li>
+                <li><a href="admin.html">Admin Panel</a></li>
               </ul>
             </div>
             <div>
@@ -435,8 +456,11 @@
                 </div>
                 <h1>${s.title}</h1>
                 <p>${s.description}</p>
-                <div class="hero-card-footer">
+                <div class="hero-price-row">
                   <span class="hero-price">${s.price}</span>
+                  <span class="hero-price-note">${s.priceNote}</span>
+                </div>
+                <div class="hero-card-footer">
                   <a href="${s.ctaHref}" class="btn btn-primary">${s.ctaText} ${ICONS.arrowRight}</a>
                   <a href="${s.secondaryHref}" class="btn btn-outline-white">${s.secondaryText}</a>
                 </div>
@@ -912,7 +936,21 @@
 
     document.getElementById('property-inquiry-form')?.addEventListener('submit', e => {
       e.preventDefault();
+      const form = e.target;
+      const inputs = form.querySelectorAll('input, textarea');
+      saveLead('nb_inquiries', {
+        id: 'INQ-' + Date.now(),
+        type: 'Property Visit',
+        propertyTitle: prop.title,
+        name: inputs[0]?.value || '',
+        phone: inputs[1]?.value || '',
+        email: inputs[2]?.value || '',
+        message: inputs[3]?.value || '',
+        status: 'New',
+        createdAt: new Date().toISOString()
+      });
       document.getElementById('property-inquiry-alert')?.classList.add('show');
+      form.reset();
     });
 
     initEmiCalculator();
@@ -954,7 +992,18 @@
     render('All');
   }
 
+  function saveLead(storageKey, record) {
+    try {
+      const existing = JSON.parse(localStorage.getItem(storageKey) || '[]');
+      existing.unshift(record);
+      localStorage.setItem(storageKey, JSON.stringify(existing));
+    } catch (_) { /* Ignore quota issues */ }
+  }
+
   function initForms() {
+    const contactSocials = document.getElementById('contact-socials-host');
+    if (contactSocials) contactSocials.innerHTML = buildSocialHtml('social-icon-btn');
+
     const contactForm = document.getElementById('contact-form');
     if (contactForm) {
       const intentParam = new URLSearchParams(window.location.search).get('intent');
@@ -965,6 +1014,17 @@
       }
       contactForm.addEventListener('submit', e => {
         e.preventDefault();
+        saveLead('nb_inquiries', {
+          id: 'INQ-' + Date.now(),
+          type: document.getElementById('contact-looking-for')?.value || 'General Inquiry',
+          name: `${document.getElementById('c-fname')?.value || ''} ${document.getElementById('c-lname')?.value || ''}`.trim(),
+          email: document.getElementById('c-email')?.value || '',
+          phone: document.getElementById('c-phone')?.value || '',
+          preferredMethod: document.getElementById('c-method')?.value || 'Phone',
+          message: document.getElementById('c-msg')?.value || '',
+          status: 'New',
+          createdAt: new Date().toISOString()
+        });
         document.getElementById('contact-alert')?.classList.add('show');
         contactForm.reset();
       });
@@ -973,6 +1033,20 @@
     if (submitPropForm) {
       submitPropForm.addEventListener('submit', e => {
         e.preventDefault();
+        saveLead('nb_submissions', {
+          id: 'SUB-' + Date.now(),
+          ownerName: document.getElementById('sp-owner')?.value || '',
+          phone: document.getElementById('sp-phone')?.value || '',
+          email: document.getElementById('sp-email')?.value || '',
+          purpose: document.getElementById('sp-purpose')?.value || 'For Sale',
+          propertyType: document.getElementById('sp-type')?.value || 'Residential',
+          expectedPrice: document.getElementById('sp-price')?.value || '₹ On Request',
+          locality: document.getElementById('sp-locality')?.value || 'Bengaluru',
+          area: document.getElementById('sp-area')?.value || '1200',
+          notes: document.getElementById('sp-notes')?.value || '',
+          status: 'Pending Review',
+          createdAt: new Date().toISOString()
+        });
         document.getElementById('submit-property-alert')?.classList.add('show');
         submitPropForm.reset();
       });

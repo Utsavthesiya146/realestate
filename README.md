@@ -23,16 +23,14 @@ This repository includes `vercel.json` configured with `"outputDirectory": "publ
 3. Upload all contents inside `d:\HB\realestat\public_html\` directly into `public_html/` (preserving `assets/`, `css/`, `js/`, `.htaccess`, and all `.html` files).
 4. Legacy WordPress paths (`/about-us/`, `/services/`, `/team/`, `/gallery/`, `/contact-us/`) automatically resolve via `.htaccess`.
 
-## 3. Updating Services & Listings
+## 3. Admin Panel (`/admin`) & Updating Services / Content
 
-All company details, services, property listings, team profiles, and gallery items are centralized in one file:
+Open **`/admin`** (e.g. `https://nammabhoomiproperties.vercel.app/admin` or `/admin.html`) to manage the entire website from one dashboard:
+- **Default Login:** `admin@nammabhoomiproperties.com` / `NammaAdmin@2026`
+- **Manage:** Company & Social Media Icons, Hero Slides, Services, Properties, Team / Agents, Gallery, Owner Guides, Testimonials, FAQs, and Client Inquiries / Owner Submissions.
+- **Live & Permanent Publishing:** Changes preview immediately in your browser via `localStorage`. Click **Download site-data.js** inside `/admin` and replace `public_html/js/site-data.js` to publish updates permanently to all visitors on Vercel/Hostinger.
 
-- `public_html/js/site-data.js`
-
-To update or highlight the **Services** section (for example, adding or renaming specific services):
-1. Open `public_html/js/site-data.js`.
-2. Edit the `services` array (`title`, `summary`, `points`, `badge`, `ctaText`, `ctaHref`).
-3. Both the Homepage (`index.html`), Services Page (`services.html`), and Footer update automatically.
+All company details, services, property listings, team profiles, and gallery items are stored in `public_html/js/site-data.js`.
 
 ## 4. Migrated Pages
 

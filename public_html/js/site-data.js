@@ -20,6 +20,13 @@ window.NAMMA_BHOOMI_DATA = {
     website: 'https://nammabhoomiproperties.com',
     logo: 'assets/images/logo.jpg',
     mapEmbedUrl: 'https://maps.google.com/maps?q=Rajiv+Gandhi+Nagara+Laggere+Bangalore+560058&t=&z=15&ie=UTF8&iwloc=&output=embed',
+    socials: {
+      facebook: 'https://www.facebook.com/',
+      instagram: 'https://www.instagram.com/',
+      twitter: 'https://x.com/',
+      youtube: 'https://www.youtube.com/',
+      linkedin: 'https://www.linkedin.com/'
+    },
     copyright: 'Copyright © 2026 Namma Bhoomi Properties. All Rights Reserved.'
   },
 
@@ -844,3 +851,25 @@ window.NAMMA_BHOOMI_DATA = {
     }
   ]
 };
+
+window.NAMMA_BHOOMI_DEFAULTS = JSON.parse(JSON.stringify(window.NAMMA_BHOOMI_DATA));
+
+try {
+  if (typeof localStorage !== 'undefined') {
+    const savedCms = localStorage.getItem('nb_cms_data');
+    if (savedCms) {
+      const parsed = JSON.parse(savedCms);
+      if (parsed && typeof parsed === 'object') {
+        Object.keys(parsed).forEach(key => {
+          if (key === 'company' && parsed.company) {
+            window.NAMMA_BHOOMI_DATA.company = Object.assign({}, window.NAMMA_BHOOMI_DATA.company, parsed.company);
+          } else if (Array.isArray(parsed[key])) {
+            window.NAMMA_BHOOMI_DATA[key] = parsed[key];
+          }
+        });
+      }
+    }
+  }
+} catch (_) {
+  // Ignore invalid or restricted storage
+}
