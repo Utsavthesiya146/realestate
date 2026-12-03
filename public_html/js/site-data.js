@@ -24,8 +24,7 @@ window.NAMMA_BHOOMI_DATA = {
       facebook: 'https://www.facebook.com/',
       instagram: 'https://www.instagram.com/',
       twitter: 'https://x.com/',
-      youtube: 'https://www.youtube.com/',
-      linkedin: 'https://www.linkedin.com/'
+      youtube: 'https://www.youtube.com/'
     },
     copyright: 'Copyright © 2026 Namma Bhoomi Properties. All Rights Reserved.'
   },
@@ -752,31 +751,55 @@ window.NAMMA_BHOOMI_DATA = {
 
   ownerGuides: [
     {
+      id: 'turnkey-construction-cost-bengaluru',
       tag: 'Construction Guide',
+      category: 'Construction',
+      date: '28 Nov 2026',
       meta: 'Bengaluru Home Builders • 4 Min Read',
       title: 'How Turnkey Construction Cost & Stage Payments Work in Bengaluru',
       summary: 'Learn how per-square-foot BOQs cover foundation, steel, concrete curing, electrical, and finishing without mid-project surprises.',
       image: 'assets/images/bengaluru-construction.jpg',
-      ctaText: 'Estimate Your Build',
-      ctaHref: '#calculators'
+      ctaText: 'Read Article',
+      ctaHref: 'blogs.html?post=turnkey-construction-cost-bengaluru',
+      content: [
+        'Building an independent home or rental floor in Bengaluru is one of the biggest financial commitments a family makes. Choosing a clear turnkey contract with an itemised Bill of Quantities (BOQ) protects you from mid-project price escalations.',
+        'In a transparent contract, every major material — cement grade, Fe-550D steel brand, electrical cabling, CP fittings, plumbing pipes, waterproofing compounds, and tile allowances — is agreed in writing before excavation starts.',
+        'Stage-linked payments ensure you only release funds after verifying physical site milestones: foundation & plinth beam, each roof slab, brickwork, plastering, and finishing. Daily supervisor checks and regular WhatsApp photo updates keep everything accountable.'
+      ]
     },
     {
+      id: 'tenant-screening-nri-property-care',
       tag: 'NRI & Landlord Care',
+      category: 'Property Management',
+      date: '22 Nov 2026',
       meta: 'Property Management • 3 Min Read',
       title: 'Tenant Screening, Police Verification & Monthly Upkeep Checklist',
       summary: 'Protect your rental property with proper agreements, move-in photo inventories, and timely maintenance inspections.',
       image: 'assets/images/hero-villa-2.jpg',
-      ctaText: 'Explore Management',
-      ctaHref: 'services.html#management-detail'
+      ctaText: 'Read Article',
+      ctaHref: 'blogs.html?post=tenant-screening-nri-property-care',
+      content: [
+        'Finding a reliable tenant matters far more than filling a house quickly. Thorough screening includes government ID verification, employment or business proof, previous landlord reference checks, and local police verification.',
+        'A documented move-in inspection checklist with timestamped photographs protects both landlord and tenant at the time of deposit settlement.',
+        'For NRI and outstation owners in Bengaluru, having one dependable local team handle rent follow-ups, plumbing/electrical fixes, property tax receipts, and periodic inspections keeps the property earning smoothly without travel.'
+      ]
     },
     {
+      id: 'bbmp-khata-ec-buyer-checklist',
       tag: 'Buyer Checklist',
+      category: 'Buyer Guide',
+      date: '15 Nov 2026',
       meta: 'Title & Approvals • 5 Min Read',
       title: 'BDA, BBMP A-Khata & EC Checks Before Paying a Token Advance',
       summary: 'Essential documents every Bengaluru plot, villa, or commercial buyer should verify before signing a sale agreement.',
       image: 'assets/images/bengaluru-plot.jpg',
-      ctaText: 'Talk To An Advisor',
-      ctaHref: 'contact-us.html?intent=Legal'
+      ctaText: 'Read Article',
+      ctaHref: 'blogs.html?post=bbmp-khata-ec-buyer-checklist',
+      content: [
+        'Before paying any booking amount for a residential plot, house, or commercial asset in Bengaluru, verify the complete chain of title deeds (Mother Deed to current Sale Deed), latest Encumbrance Certificate (EC), and up-to-date property tax paid receipts.',
+        'Confirm whether the property carries BDA, BBMP A-Khata, or proper conversion/sanction approvals matching the physical built-up measurements and road width.',
+        'At Namma Bhoomi Properties, our Laggere advisory team reviews document checklists upfront and coordinates with bank legal teams so buyers proceed with total clarity and zero hidden surprises.'
+      ]
     }
   ],
 

@@ -34,11 +34,10 @@
     chevronDown: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg>',
     whatsapp: '<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12.03 2a10 10 0 0 0-8.57 15.16L2 22l5-1.31A10 10 0 1 0 12.03 2Zm5.8 14.12c-.24.68-1.42 1.3-1.97 1.38-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.73-.64-3.04-1.31-5.02-4.38-5.17-4.58-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.27-.3.6-.38.8-.38h.58c.18 0 .43-.07.67.51.25.6.85 2.08.92 2.23.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.3.31-.13.61.18.3.78 1.29 1.67 2.09 1.15 1.02 2.11 1.34 2.41 1.49.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.22.58.35.07.12.07.72-.17 1.4Z"/></svg>',
     chevronUp: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m18 15-6-6-6 6"/></svg>',
-    facebook: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>',
-    instagram: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="20" x="2" y="2" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>',
-    twitter: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4l16 16M20 4 4 20"/></svg>',
-    youtube: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>',
-    linkedin: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>'
+    facebook: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>',
+    instagram: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="20" x="2" y="2" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>',
+    twitter: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4l16 16M20 4 4 20"/></svg>',
+    youtube: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>'
   };
 
   function buildSocialHtml(itemClass) {
@@ -47,8 +46,7 @@
       { key: 'facebook', label: 'Facebook', url: s.facebook },
       { key: 'instagram', label: 'Instagram', url: s.instagram },
       { key: 'twitter', label: 'X (Twitter)', url: s.twitter },
-      { key: 'youtube', label: 'YouTube', url: s.youtube },
-      { key: 'linkedin', label: 'LinkedIn', url: s.linkedin }
+      { key: 'youtube', label: 'YouTube', url: s.youtube }
     ].filter(i => i.url);
     return items.map(i => `<a href="${i.url}" target="_blank" rel="noopener" class="${itemClass}" aria-label="${i.label}" title="${i.label}">${ICONS[i.key]}</a>`).join('');
   }
@@ -74,11 +72,10 @@
     const favCount = getStoredIds(STORAGE_FAVS).length;
     const navItems = [
       { label: 'Home', href: 'index.html' },
-      { label: 'Services', href: 'services.html', dropdown: true },
-      { label: 'Properties', href: 'properties.html' },
       { label: 'About Us', href: 'about-us.html' },
-      { label: 'Team', href: 'team.html' },
+      { label: 'Services', href: 'services.html', dropdown: true },
       { label: 'Gallery', href: 'gallery.html' },
+      { label: 'Blogs', href: 'blogs.html' },
       { label: 'Contact Us', href: 'contact-us.html' }
     ];
 
@@ -86,7 +83,8 @@
     if (topBarHost) {
       const linksHtml = navItems
         .map(item => {
-          const isActive = page === item.href || (page === 'property-details.html' && item.href === 'properties.html');
+          const isServiceChild = page === 'properties.html' || page === 'property-details.html' || page === 'submit-property.html';
+          const isActive = page === item.href || (item.dropdown && isServiceChild);
           if (item.dropdown) {
             return `
               <li class="nav-dropdown">
@@ -102,11 +100,15 @@
                   </a>
                   <a href="properties.html" class="nav-dd-item">
                     <span class="nav-dd-ic">${ICONS.home}</span>
-                    <span><strong>Buy, Sell &amp; Commercial</strong><span>Verified Bengaluru listings &amp; free appraisals</span></span>
+                    <span><strong>Properties &amp; Listings</strong><span>Homes for sale, commercial spaces &amp; plots</span></span>
+                  </a>
+                  <a href="submit-property.html" class="nav-dd-item">
+                    <span class="nav-dd-ic">${ICONS.key}</span>
+                    <span><strong>List Your Property</strong><span>Free property appraisal &amp; verified buyers</span></span>
                   </a>
                   <a href="services.html" class="nav-dd-item">
                     <span class="nav-dd-ic">${ICONS.clipboard}</span>
-                    <span><strong>View All 8 Services</strong><span>Full real estate &amp; advisory catalog</span></span>
+                    <span><strong>All 8 Services</strong><span>Full real estate &amp; advisory catalog</span></span>
                   </a>
                 </div>
               </li>
@@ -118,26 +120,25 @@
 
       const mobileLinksHtml = navItems
         .map(item => {
-          const isActive = page === item.href || (page === 'property-details.html' && item.href === 'properties.html');
+          const isServiceChild = page === 'properties.html' || page === 'property-details.html' || page === 'submit-property.html';
+          const isActive = page === item.href || (item.dropdown && isServiceChild);
           return `<li><a href="${item.href}" class="${isActive ? 'active' : ''}">${item.label}</a></li>`;
         })
-        .join('');
+        .join('') + '<li><a href="properties.html">Properties &amp; Listings</a></li><li><a href="admin.html">Admin Panel</a></li>';
 
       topBarHost.innerHTML = `
         <div class="top-bar">
           <div class="container top-bar-inner">
             <div class="top-bar-info">
               <a class="top-bar-item" href="${DATA.company.phoneHref}">${ICONS.phone}<span>${DATA.company.phone}</span></a>
-              <a class="top-bar-item" href="mailto:${DATA.company.email}">${ICONS.mail}<span>${DATA.company.email}</span></a>
-              <span class="top-bar-item">${ICONS.clock}<span>${DATA.company.hours}</span></span>
-              <span class="top-bar-item">${ICONS.pin}<span>Laggere, Bengaluru 560058</span></span>
+              <a class="top-bar-item top-bar-item-email" href="mailto:${DATA.company.email}">${ICONS.mail}<span>${DATA.company.email}</span></a>
+              <span class="top-bar-item top-bar-hours">${ICONS.clock}<span>${DATA.company.hours}</span></span>
             </div>
             <div class="top-bar-actions">
               <div class="topbar-socials">${buildSocialHtml('')}</div>
               <a href="properties.html?favorites=1" class="top-bar-link" id="fav-header-link">
                 ${ICONS.heart} <span>Saved</span> <span class="badge-count" id="fav-count-badge">${favCount}</span>
               </a>
-              <a href="submit-property.html" class="top-bar-link">List Property</a>
               <a href="admin.html" class="top-bar-link" style="color:var(--beyot-amber)">Admin</a>
             </div>
           </div>
@@ -207,9 +208,9 @@
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about-us.html">About Us</a></li>
                 <li><a href="services.html">Services</a></li>
-                <li><a href="properties.html">All Properties</a></li>
-                <li><a href="team.html">Our Team</a></li>
+                <li><a href="properties.html">Properties &amp; Listings</a></li>
                 <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="blogs.html">Blogs &amp; Insights</a></li>
                 <li><a href="contact-us.html">Contact Us</a></li>
                 <li><a href="admin.html">Admin Panel</a></li>
               </ul>
@@ -1067,6 +1068,69 @@
     }
   }
 
+  function initBlogsPage() {
+    const grid = document.getElementById('blogs-grid');
+    if (!grid) return;
+
+    const readerModal = document.getElementById('blog-modal');
+    const readerTitle = document.getElementById('blog-modal-title');
+    const readerMeta = document.getElementById('blog-modal-meta');
+    const readerImg = document.getElementById('blog-modal-img');
+    const readerBody = document.getElementById('blog-modal-body');
+
+    function openPost(postId) {
+      const post = DATA.ownerGuides.find(g => g.id === postId) || DATA.ownerGuides[0];
+      if (!post || !readerModal) return;
+      readerTitle.textContent = post.title;
+      readerMeta.textContent = `${post.tag} • ${post.date || 'Recent'} • ${post.meta}`;
+      readerImg.src = post.image;
+      readerImg.alt = post.title;
+      const paras = Array.isArray(post.content) && post.content.length ? post.content : [post.summary];
+      readerBody.innerHTML = paras.map(p => `<p>${p}</p>`).join('');
+      readerModal.classList.add('open');
+    }
+
+    function render(cat) {
+      const list = cat === 'All' ? DATA.ownerGuides : DATA.ownerGuides.filter(g => g.category === cat);
+      grid.innerHTML = list
+        .map(g => `
+          <article class="guide-card">
+            <div class="guide-thumb">
+              <img src="${g.image}" alt="${g.title}" loading="lazy" />
+              <span class="guide-tag">${g.tag}</span>
+            </div>
+            <div class="guide-body">
+              <div class="guide-meta">${g.date || ''} • ${g.meta}</div>
+              <h3>${g.title}</h3>
+              <p>${g.summary}</p>
+              <button type="button" class="service-link" style="background:none;border-left:0;border-right:0;border-bottom:0;cursor:pointer;text-align:left" data-open-blog="${g.id || ''}">Read Full Article ${ICONS.arrowRight}</button>
+            </div>
+          </article>
+        `)
+        .join('');
+    }
+
+    document.querySelectorAll('#blog-filters .filter-tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#blog-filters .filter-tab-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        render(btn.getAttribute('data-cat'));
+      });
+    });
+
+    grid.addEventListener('click', e => {
+      const btn = e.target.closest('[data-open-blog]');
+      if (btn) openPost(btn.getAttribute('data-open-blog'));
+    });
+
+    document.getElementById('blog-modal-close')?.addEventListener('click', () => readerModal?.classList.remove('open'));
+    readerModal?.addEventListener('click', e => { if (e.target === readerModal) readerModal.classList.remove('open'); });
+
+    render('All');
+    const postParam = new URLSearchParams(window.location.search).get('post');
+    if (postParam) openPost(postParam);
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
     renderGlobalChrome();
     initHomePage();
@@ -1076,6 +1140,7 @@
     initPropertiesPage();
     initPropertyDetailsPage();
     initGalleryPage();
+    initBlogsPage();
     initForms();
     initRevealObserver();
   });

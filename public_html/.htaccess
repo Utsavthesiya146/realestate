@@ -10,6 +10,7 @@ ErrorDocument 404 /404.html
   RewriteRule ^services/?$ services.html [L,NC]
   RewriteRule ^team/?$ team.html [L,NC]
   RewriteRule ^gallery/?$ gallery.html [L,NC]
+  RewriteRule ^blogs/?$ blogs.html [L,NC]
   RewriteRule ^contact-us/?$ contact-us.html [L,NC]
   RewriteRule ^properties/?$ properties.html [L,NC]
   RewriteRule ^submit-property/?$ submit-property.html [L,NC]

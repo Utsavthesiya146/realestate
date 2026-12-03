@@ -252,30 +252,33 @@ ul { margin: 0; padding: 0; list-style: none; }
   display: flex;
   align-items: center;
   justify-content: space-between;
-  min-height: 42px;
+  min-height: 40px;
   gap: 16px;
-  flex-wrap: wrap;
-  padding: 6px 0;
+  flex-wrap: nowrap;
+  white-space: nowrap;
+  padding: 4px 0;
 }
 
 .top-bar-info {
   display: flex;
   align-items: center;
-  flex-wrap: wrap;
-  gap: 20px;
+  flex-wrap: nowrap;
+  gap: 18px;
+  min-width: 0;
 }
 
 .top-bar-item {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
+  gap: 6px;
   color: #D5D8EB;
+  font-size: 12.5px;
 }
 
 .top-bar-item:hover { color: var(--beyot-amber); }
 .top-bar-item svg { color: var(--beyot-amber); flex-shrink: 0; }
 
-.top-bar-actions { display: flex; align-items: center; gap: 16px; }
+.top-bar-actions { display: flex; align-items: center; gap: 14px; flex-shrink: 0; }
 
 .top-bar-link {
   display: inline-flex;
@@ -1862,6 +1865,7 @@ textarea.form-control { height: auto; min-height: 118px; padding: 12px 14px; res
    Responsive Breakpoints
    ========================================================================== */
 @media (max-width: 1080px) {
+  .top-bar-hours { display: none; }
   .main-nav { display: none; }
   .header-cta { display: none; }
   .mobile-menu-toggle { display: inline-flex; }
@@ -1888,6 +1892,7 @@ textarea.form-control { height: auto; min-height: 118px; padding: 12px 14px; res
 }
 
 @media (max-width: 680px) {
+  .top-bar-item-email { display: none; }
   .hero-slider, .hero-slides { min-height: 560px; height: auto; }
   .hero-slide.active { position: relative; }
   .hero-slide-overlay { position: relative; padding: 36px 12px 54px; }

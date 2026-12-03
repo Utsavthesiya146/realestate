@@ -282,20 +282,24 @@
       ]
     },
     guides: {
-      title: 'Owner & Builder Guides',
+      title: 'Blogs & Guides',
       key: 'ownerGuides',
       columns: [
         { label: 'Cover', render: r => `<img src="${escapeHtml(r.image)}" class="admin-thumb" alt="" />` },
-        { label: 'Title & Tag', render: r => `<strong>${escapeHtml(r.title)}</strong><br><small>${escapeHtml(r.tag)}</small>` },
-        { label: 'Meta', render: r => escapeHtml(r.meta) }
+        { label: 'Title & Tag', render: r => `<strong>${escapeHtml(r.title)}</strong><br><small>${escapeHtml(r.tag)} • ${escapeHtml(r.category || '')}</small>` },
+        { label: 'Date / Meta', render: r => `${escapeHtml(r.date || '')}<br><small>${escapeHtml(r.meta)}</small>` }
       ],
       fields: [
+        { name: 'id', label: 'Article Slug ID', required: true },
         { name: 'tag', label: 'Badge Tag', required: true },
+        { name: 'category', label: 'Blog Category', type: 'select', options: ['Construction', 'Property Management', 'Buyer Guide'] },
+        { name: 'date', label: 'Published Date', default: '03 Dec 2026' },
         { name: 'meta', label: 'Meta / Read Time', required: true },
-        { name: 'title', label: 'Guide Headline', required: true },
-        { name: 'summary', label: 'Summary', type: 'textarea', required: true },
-        { name: 'ctaText', label: 'Button Label', default: 'Read More' },
-        { name: 'ctaHref', label: 'Target Link', default: 'services.html' },
+        { name: 'title', label: 'Blog Headline', required: true },
+        { name: 'summary', label: 'Short Summary', type: 'textarea', required: true },
+        { name: 'content', label: 'Full Article Paragraphs (one per line)', type: 'textarea', isList: true },
+        { name: 'ctaText', label: 'Button Label', default: 'Read Article' },
+        { name: 'ctaHref', label: 'Target Link', default: 'blogs.html' },
         { name: 'image', label: 'Cover Image', type: 'image', default: 'assets/images/bengaluru-construction.jpg' }
       ]
     },
@@ -398,7 +402,6 @@
             <div class="form-field"><label>Instagram URL</label><input name="instagram" class="form-control" value="${escapeHtml(s.instagram || '')}" placeholder="https://instagram.com/..." /></div>
             <div class="form-field"><label>X (Twitter) URL</label><input name="twitter" class="form-control" value="${escapeHtml(s.twitter || '')}" placeholder="https://x.com/..." /></div>
             <div class="form-field"><label>YouTube URL</label><input name="youtube" class="form-control" value="${escapeHtml(s.youtube || '')}" placeholder="https://youtube.com/..." /></div>
-            <div class="form-field"><label>LinkedIn URL</label><input name="linkedin" class="form-control" value="${escapeHtml(s.linkedin || '')}" placeholder="https://linkedin.com/..." /></div>
           </div>
           <button type="submit" class="btn btn-primary" style="width:fit-content">Save Company &amp; Social Settings</button>
         </form>
@@ -422,8 +425,7 @@
         facebook: fd.get('facebook'),
         instagram: fd.get('instagram'),
         twitter: fd.get('twitter'),
-        youtube: fd.get('youtube'),
-        linkedin: fd.get('linkedin')
+        youtube: fd.get('youtube')
       };
       persistCms('Company details & social media links saved!');
     });
@@ -721,3 +723,4 @@
     });
   });
 })();
+
