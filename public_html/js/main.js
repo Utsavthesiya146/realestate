@@ -417,30 +417,6 @@
       .join('');
   }
 
-  function renderAgents(targetId) {
-    const host = document.getElementById(targetId);
-    if (!host) return;
-    host.innerHTML = DATA.agents
-      .map(a => `
-        <article class="agent-card reveal">
-          <div class="agent-photo-wrap">
-            <img src="${a.image}" alt="${a.name}" loading="lazy" />
-            <span class="agent-role-badge">${a.role}</span>
-          </div>
-          <div class="agent-info">
-            <h3>${a.name}</h3>
-            <div class="agent-specialty">${a.specialty}</div>
-            <p class="agent-bio">${a.bio}</p>
-            <div class="agent-contacts">
-              <a href="tel:${a.phone.replace(/[^+\d]/g, '')}">${ICONS.phone} ${a.phone}</a>
-              <a href="mailto:${a.email}">${ICONS.mail} ${a.email}</a>
-            </div>
-          </div>
-        </article>
-      `)
-      .join('');
-  }
-
   function initHeroSlider() {
     const host = document.getElementById('hero-slider');
     if (!host) return;
@@ -701,9 +677,7 @@
         .join('');
     }
 
-    // Agents, Testimonials, Guides, FAQs
-    renderAgents('home-agents-grid');
-
+    // Testimonials, Guides, FAQs
     const testHost = document.getElementById('home-testimonials-grid');
     if (testHost) {
       testHost.innerHTML = DATA.testimonials
@@ -1135,8 +1109,6 @@
     renderGlobalChrome();
     initHomePage();
     renderServices('services-page-grid');
-    renderAgents('about-agents-grid');
-    renderAgents('team-agents-grid');
     initPropertiesPage();
     initPropertyDetailsPage();
     initGalleryPage();

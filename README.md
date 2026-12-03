@@ -27,7 +27,7 @@ This repository includes `vercel.json` configured with `"outputDirectory": "publ
 
 Open **`/admin`** (e.g. `https://nammabhoomiproperties.vercel.app/admin` or `/admin.html`) to manage the entire website from one dashboard:
 - **Default Login:** `admin@nammabhoomiproperties.com` / `NammaAdmin@2026`
-- **Manage:** Company & Social Media Icons, Hero Slides, Services, Properties, Team / Agents, Gallery, Owner Guides, Testimonials, FAQs, and Client Inquiries / Owner Submissions.
+- **Manage:** Company & Social Media Icons, Hero Slides, Services, Properties, Gallery, Blogs & Guides, Testimonials, FAQs, and Client Inquiries / Owner Submissions.
 - **Live & Permanent Publishing:** Changes preview immediately in your browser via `localStorage`. Click **Download site-data.js** inside `/admin` and replace `public_html/js/site-data.js` to publish updates permanently to all visitors on Vercel/Hostinger.
 
 All company details, services, property listings, team profiles, and gallery items are stored in `public_html/js/site-data.js`.
@@ -38,11 +38,12 @@ All company details, services, property listings, team profiles, and gallery ite
 |---|---|---|
 | `/` | `index.html` | Beyot Hero Slider, Search Tabs, Services, Featured Listings, EMI Calculator, Team & Testimonials |
 | `/services/` | `services.html` | Core Real Estate Services & Execution Process |
-| `/about-us/` | `about-us.html` | Our Story, 3 Pillars & Expert Agents |
-| `/team/` | `team.html` | Agent Profiles & Direct Contact |
+| `/about-us/` | `about-us.html` | Our Story, Vision, Mission & Values |
 | `/gallery/` | `gallery.html` | Filterable Portfolio Gallery + Lightbox |
+| `/blogs/` | `blogs.html` | Bengaluru Real Estate & Construction Blogs |
 | `/contact-us/` | `contact-us.html` | Inquiry Form, Laggere Bengaluru Office Card & Google Map |
-| *New* | `properties.html` | Filterable Grid/List Archive + Compare Drawer & Favorites |
-| *New* | `property-details.html` | Gallery, Specs, Amenities, Inquiry & EMI Estimator |
-| *New* | `submit-property.html` | Free Property Registration & Appraisal Form |
+| *Services Menu* | `properties.html` | Filterable Grid/List Archive + Compare Drawer & Favorites |
+| *Services Menu* | `property-details.html` | Gallery, Specs, Amenities, Inquiry & EMI Estimator |
+| *Services Menu* | `submit-property.html` | Free Property Registration & Appraisal Form |
+| `/admin` | `admin.html` | Complete CMS Admin Panel |
 

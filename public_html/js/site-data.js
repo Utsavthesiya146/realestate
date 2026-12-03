@@ -295,8 +295,8 @@ window.NAMMA_BHOOMI_DATA = {
       step: '02',
       title: 'We Work With Your Budget',
       description: 'Whether buying your first home, building a duplex, or investing in commercial space, we structure options around real financial comfort.',
-      ctaText: 'Find an Advisor',
-      ctaHref: 'team.html'
+      ctaText: 'Contact Us',
+      ctaHref: 'contact-us.html'
     },
     {
       step: '03',
@@ -685,49 +685,6 @@ window.NAMMA_BHOOMI_DATA = {
       yearBuilt: '2024',
       facing: 'East Facing',
       plotSize: '2,850 Sq Ft'
-    }
-  ],
-
-  agents: [
-    {
-      name: 'Mohan Kumar RA',
-      role: 'Founder & Principal Consultant',
-      specialty: 'Residential Homes, Construction & BDA Plots',
-      experience: '12+ Years in Bengaluru Real Estate',
-      bio: 'Leading Namma Bhoomi Properties from Laggere with honest appraisals, turnkey home construction oversight, and clear-title advisory.',
-      phone: '+91-98459-45381',
-      email: 'info@nammabhoomiproperties.com',
-      image: 'assets/images/agent-1.jpg'
-    },
-    {
-      name: 'Kavya Shetty',
-      role: 'Senior Residential Advisor',
-      specialty: 'Villas & Gated Apartments',
-      experience: '8+ Years Experience',
-      bio: 'Specializes in helping homebuyers shortlist ready-to-move apartments and independent villas with verified bank loan approvals.',
-      phone: '+91-98459-45381',
-      email: 'info@nammabhoomiproperties.com',
-      image: 'assets/images/agent-2.jpg'
-    },
-    {
-      name: 'Raghavendra Gowda',
-      role: 'Commercial & Construction Lead',
-      specialty: 'Commercial Spaces & Turnkey Projects',
-      experience: '10+ Years Experience',
-      bio: 'Advises business owners and investors on high-yield office floors, retail spaces, and commercial building execution.',
-      phone: '+91-98459-45381',
-      email: 'info@nammabhoomiproperties.com',
-      image: 'assets/images/agent-3.jpg'
-    },
-    {
-      name: 'Suresh Kulkarni',
-      role: 'Property Management & Legal Lead',
-      specialty: 'Tenant Care, NRI Support & Khata Docs',
-      experience: '9+ Years Experience',
-      bio: 'Oversees tenant verification, monthly rent statements, preventive maintenance, and smooth Sub-Registrar documentation.',
-      phone: '+91-98459-45381',
-      email: 'info@nammabhoomiproperties.com',
-      image: 'assets/images/agent-4.jpg'
     }
   ],
 

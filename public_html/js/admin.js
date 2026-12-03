@@ -28,11 +28,7 @@
     'assets/images/property-independent-3.jpg',
     'assets/images/commercial-tower-tall.jpg',
     'assets/images/about-site-team.jpg',
-    'assets/images/appraisal-banner.jpg',
-    'assets/images/agent-1.jpg',
-    'assets/images/agent-2.jpg',
-    'assets/images/agent-3.jpg',
-    'assets/images/agent-4.jpg'
+    'assets/images/appraisal-banner.jpg'
   ];
 
   let cmsData = JSON.parse(JSON.stringify(window.NAMMA_BHOOMI_DATA));
@@ -82,7 +78,6 @@
       'cnt-hero': cmsData.heroSlides.length,
       'cnt-services': cmsData.services.length,
       'cnt-properties': cmsData.properties.length,
-      'cnt-agents': cmsData.agents.length,
       'cnt-gallery': cmsData.gallery.length,
       'cnt-guides': cmsData.ownerGuides.length,
       'cnt-testimonials': cmsData.testimonials.length,
@@ -246,26 +241,6 @@
         else item.gallery[0] = item.image;
         return item;
       }
-    },
-    agents: {
-      title: 'Team & Consultants',
-      key: 'agents',
-      columns: [
-        { label: 'Photo', render: r => `<img src="${escapeHtml(r.image)}" class="admin-thumb" alt="" />` },
-        { label: 'Name & Role', render: r => `<strong>${escapeHtml(r.name)}</strong><br><small style="color:var(--beyot-muted)">${escapeHtml(r.role)}</small>` },
-        { label: 'Specialty', render: r => escapeHtml(r.specialty) },
-        { label: 'Contact', render: r => `${escapeHtml(r.phone)}<br><small>${escapeHtml(r.email)}</small>` }
-      ],
-      fields: [
-        { name: 'name', label: 'Full Name', required: true },
-        { name: 'role', label: 'Role / Designation', required: true },
-        { name: 'specialty', label: 'Specialization', required: true },
-        { name: 'experience', label: 'Experience', default: '8+ Years Experience' },
-        { name: 'bio', label: 'Short Bio', type: 'textarea', required: true },
-        { name: 'phone', label: 'Phone', default: '+91-98459-45381', required: true },
-        { name: 'email', label: 'Email', default: 'info@nammabhoomiproperties.com', required: true },
-        { name: 'image', label: 'Portrait Photo', type: 'image', default: 'assets/images/agent-1.jpg' }
-      ]
     },
     gallery: {
       title: 'Portfolio Gallery',
