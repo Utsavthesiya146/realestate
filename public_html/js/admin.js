@@ -74,7 +74,10 @@
   }
 
   function updateBadges() {
+    const s = (cmsData.company && cmsData.company.socials) || {};
+    const activeSocials = ['facebook', 'instagram', 'twitter', 'youtube'].filter(k => String(s[k] ?? '').trim() !== '').length;
     const map = {
+      'cnt-socials': activeSocials,
       'cnt-hero': cmsData.heroSlides.length,
       'cnt-services': cmsData.services.length,
       'cnt-properties': cmsData.properties.length,
@@ -322,12 +325,13 @@
           <button type="button" class="btn btn-dark btn-xs" id="change-pass-btn">Change Admin Password</button>
         </div>
         <p style="color:var(--beyot-muted);font-size:14.5px">
-          From this panel you control <strong>100% of Namma Bhoomi Properties</strong>: Company address, phone &amp; social media icons, Hero slides, Services (Homes for Sale, Commercial, Construction, Property Management, etc.), Property Listings, Consultants, Gallery photos, Guides, Testimonials, FAQs, and Customer Leads.
+          From this panel you control <strong>100% of Namma Bhoomi Properties</strong>: Company address, phone &amp; Social Media links, Hero slides, Services (Homes for Sale, Commercial, Construction, Property Management, etc.), Property Listings, Gallery photos, Blogs &amp; Guides, Testimonials, FAQs, and Customer Leads.
         </p>
         <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:16px">
           <button type="button" class="btn btn-primary btn-sm" data-jump="services">+ Manage Services</button>
           <button type="button" class="btn btn-dark btn-sm" data-jump="properties">+ Add / Edit Property</button>
-          <button type="button" class="btn btn-outline btn-sm" data-jump="company">Edit Social Links &amp; Contact</button>
+          <button type="button" class="btn btn-outline btn-sm" data-jump="socials">Manage Social Media Links</button>
+          <button type="button" class="btn btn-outline btn-sm" data-jump="company">Edit Company Contact</button>
           <button type="button" class="btn btn-outline btn-sm" data-jump="inquiries">View Inquiries (${inqs.length + subs.length})</button>
         </div>
       </div>
@@ -350,10 +354,12 @@
 
   function renderCompanyTab(host) {
     const c = cmsData.company;
-    const s = c.socials || {};
     host.innerHTML = `
       <div class="admin-card">
-        <div class="admin-card-head"><h2>Company Information &amp; Social Media Icons</h2></div>
+        <div class="admin-card-head">
+          <h2>Company Information &amp; Contact Details</h2>
+          <button type="button" class="btn btn-outline btn-xs" id="jump-socials-btn">Manage Social Media Links →</button>
+        </div>
         <form id="admin-company-form" class="emi-form">
           <div class="form-grid-2">
             <div class="form-field"><label>Company Name</label><input name="name" class="form-control" value="${escapeHtml(c.name)}" required /></div>
@@ -370,18 +376,12 @@
           </div>
           <div class="form-field"><label>Full Office Address</label><textarea name="fullAddress" class="form-control">${escapeHtml(c.fullAddress)}</textarea></div>
           <div class="form-field"><label>Footer Copyright Text</label><input name="copyright" class="form-control" value="${escapeHtml(c.copyright)}" /></div>
-
-          <h3 style="font-size:16px;margin:14px 0 4px;padding-top:14px;border-top:1px solid var(--beyot-border)">Social Media Links (Header, Footer &amp; Contact Page)</h3>
-          <div class="form-grid-2">
-            <div class="form-field"><label>Facebook URL</label><input name="facebook" class="form-control" value="${escapeHtml(s.facebook || '')}" placeholder="https://facebook.com/..." /></div>
-            <div class="form-field"><label>Instagram URL</label><input name="instagram" class="form-control" value="${escapeHtml(s.instagram || '')}" placeholder="https://instagram.com/..." /></div>
-            <div class="form-field"><label>X (Twitter) URL</label><input name="twitter" class="form-control" value="${escapeHtml(s.twitter || '')}" placeholder="https://x.com/..." /></div>
-            <div class="form-field"><label>YouTube URL</label><input name="youtube" class="form-control" value="${escapeHtml(s.youtube || '')}" placeholder="https://youtube.com/..." /></div>
-          </div>
-          <button type="submit" class="btn btn-primary" style="width:fit-content">Save Company &amp; Social Settings</button>
+          <button type="submit" class="btn btn-primary" style="width:fit-content">Save Company Settings</button>
         </form>
       </div>
     `;
+
+    document.getElementById('jump-socials-btn')?.addEventListener('click', () => switchTab('socials'));
 
     document.getElementById('admin-company-form')?.addEventListener('submit', e => {
       e.preventDefault();
@@ -396,13 +396,121 @@
       cmsData.company.hours = fd.get('hours');
       cmsData.company.fullAddress = fd.get('fullAddress');
       cmsData.company.copyright = fd.get('copyright');
+      persistCms('Company details saved!');
+    });
+  }
+
+  const SOCIAL_PLATFORMS = [
+    {
+      key: 'facebook',
+      label: 'Facebook',
+      placeholder: '# or https://www.facebook.com/nammabhoomi',
+      icon: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>'
+    },
+    {
+      key: 'instagram',
+      label: 'Instagram',
+      placeholder: '# or https://www.instagram.com/nammabhoomi',
+      icon: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="20" x="2" y="2" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>'
+    },
+    {
+      key: 'twitter',
+      label: 'X (Twitter)',
+      placeholder: '# or https://x.com/nammabhoomi',
+      icon: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4l16 16M20 4 4 20"/></svg>'
+    },
+    {
+      key: 'youtube',
+      label: 'YouTube',
+      placeholder: '# or https://www.youtube.com/@nammabhoomi',
+      icon: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>'
+    }
+  ];
+
+  function socialStatusPill(val) {
+    const trimmed = String(val ?? '').trim();
+    if (!trimmed) return '<span class="status-pill">Hidden</span>';
+    if (trimmed === '#') return '<span class="status-pill featured">Placeholder (#)</span>';
+    return '<span class="status-pill ok">Live URL</span>';
+  }
+
+  function renderSocialsTab(host) {
+    const s = (cmsData.company && cmsData.company.socials) || {};
+    const previewHtml = SOCIAL_PLATFORMS
+      .filter(p => String(s[p.key] ?? '').trim() !== '')
+      .map(p => `<span title="${p.label}: ${escapeHtml(s[p.key])}" style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:8px;background:rgba(255,255,255,0.1);color:#F7A823;border:1px solid rgba(255,255,255,0.16)">${p.icon}</span>`)
+      .join('') || '<span style="color:#C5C8DC;font-size:13px">All social icons are currently hidden.</span>';
+
+    host.innerHTML = `
+      <div class="admin-card">
+        <div class="admin-card-head">
+          <div>
+            <h2>Social Media Management</h2>
+            <span style="font-size:13px;color:var(--beyot-muted)">Appears in Header Top Bar, Footer &amp; Contact Page. Use <code>#</code> for coming soon links, paste your profile URL, or leave blank to hide.</span>
+          </div>
+          <button type="button" class="btn btn-dark btn-xs" id="social-set-all-hash">Set All to #</button>
+        </div>
+
+        <div style="background:var(--beyot-dark);color:#FFFFFF;padding:14px 18px;border-radius:8px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:20px">
+          <span style="font-size:13px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#D5D8EB">Live Website Icon Preview</span>
+          <div style="display:flex;gap:10px;align-items:center">${previewHtml}</div>
+        </div>
+
+        <form id="admin-socials-form" class="emi-form">
+          ${SOCIAL_PLATFORMS.map(p => {
+            const val = String(s[p.key] ?? '');
+            return `
+              <div style="border:1px solid var(--beyot-border);padding:16px;border-radius:8px;background:#FAF9F6">
+                <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:10px">
+                  <div style="display:flex;align-items:center;gap:10px">
+                    <span style="width:36px;height:36px;border-radius:8px;background:var(--beyot-dark);color:var(--beyot-amber);display:inline-flex;align-items:center;justify-content:center">${p.icon}</span>
+                    <div>
+                      <strong style="font-size:14.5px;color:var(--beyot-dark)">${p.label}</strong>
+                    </div>
+                  </div>
+                  ${socialStatusPill(val)}
+                </div>
+                <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+                  <input name="${p.key}" id="social-input-${p.key}" class="form-control" style="flex:1;min-width:220px;background:#FFFFFF" value="${escapeHtml(val)}" placeholder="${p.placeholder}" />
+                  <button type="button" class="btn btn-outline btn-xs" data-social-fill="${p.key}" data-val="#">Use #</button>
+                  <button type="button" class="btn btn-dark btn-xs" data-social-fill="${p.key}" data-val="">Hide</button>
+                </div>
+              </div>
+            `;
+          }).join('')}
+          <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:6px">
+            <button type="submit" class="btn btn-primary">Save Social Media Links</button>
+          </div>
+        </form>
+      </div>
+    `;
+
+    host.querySelectorAll('[data-social-fill]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const key = btn.getAttribute('data-social-fill');
+        const val = btn.getAttribute('data-val') ?? '';
+        const inp = document.getElementById(`social-input-${key}`);
+        if (inp) inp.value = val;
+      });
+    });
+
+    document.getElementById('social-set-all-hash')?.addEventListener('click', () => {
+      SOCIAL_PLATFORMS.forEach(p => {
+        const inp = document.getElementById(`social-input-${p.key}`);
+        if (inp) inp.value = '#';
+      });
+    });
+
+    document.getElementById('admin-socials-form')?.addEventListener('submit', e => {
+      e.preventDefault();
+      const fd = new FormData(e.target);
       cmsData.company.socials = {
-        facebook: fd.get('facebook'),
-        instagram: fd.get('instagram'),
-        twitter: fd.get('twitter'),
-        youtube: fd.get('youtube')
+        facebook: String(fd.get('facebook') ?? '').trim(),
+        instagram: String(fd.get('instagram') ?? '').trim(),
+        twitter: String(fd.get('twitter') ?? '').trim(),
+        youtube: String(fd.get('youtube') ?? '').trim()
       };
-      persistCms('Company details & social media links saved!');
+      persistCms('Social media links updated across Header, Footer & Contact page!');
     });
   }
 
@@ -601,6 +709,7 @@
     if (!host) return;
     if (activeTab === 'overview') renderOverview(host);
     else if (activeTab === 'company') renderCompanyTab(host);
+    else if (activeTab === 'socials') renderSocialsTab(host);
     else if (activeTab === 'inquiries') renderInquiriesTab(host);
     else if (COLLECTION_CONFIG[activeTab]) renderCollectionTab(host, activeTab);
   }

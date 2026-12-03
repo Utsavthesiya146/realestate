@@ -21,10 +21,10 @@ window.NAMMA_BHOOMI_DATA = {
     logo: 'assets/images/logo.jpg',
     mapEmbedUrl: 'https://maps.google.com/maps?q=Rajiv+Gandhi+Nagara+Laggere+Bangalore+560058&t=&z=15&ie=UTF8&iwloc=&output=embed',
     socials: {
-      facebook: 'https://www.facebook.com/',
-      instagram: 'https://www.instagram.com/',
-      twitter: 'https://x.com/',
-      youtube: 'https://www.youtube.com/'
+      facebook: '#',
+      instagram: '#',
+      twitter: '#',
+      youtube: '#'
     },
     copyright: 'Copyright © 2026 Namma Bhoomi Properties. All Rights Reserved.'
   },

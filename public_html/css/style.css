@@ -309,8 +309,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   position: sticky;
   top: 0;
   z-index: 900;
-  background-color: rgba(7, 11, 36, 0.96);
-  backdrop-filter: blur(12px);
+  background-color: var(--beyot-dark);
   color: #FFFFFF;
   border-bottom: 1px solid var(--beyot-border-dark);
   transition: box-shadow 0.3s ease;
@@ -413,20 +412,32 @@ ul { margin: 0; padding: 0; list-style: none; }
 /* Services Dropdown Menu */
 .nav-dropdown { position: relative; }
 
+.nav-link-chevron {
+  transition: transform 0.25s ease, color 0.25s ease;
+}
+
+.nav-dropdown:hover .nav-link-chevron,
+.nav-dropdown.open .nav-link-chevron {
+  transform: rotate(180deg);
+  color: var(--beyot-amber);
+}
+
 .nav-dropdown-menu {
   position: absolute;
   top: calc(100% + 12px);
   left: 50%;
   transform: translate(-50%, 8px);
-  width: 340px;
+  width: 356px;
   padding: 10px;
   background-color: #FFFFFF;
   color: var(--beyot-dark);
+  border: 1px solid var(--beyot-border);
   border-top: 3px solid var(--beyot-accent);
+  border-radius: 10px;
   box-shadow: var(--shadow-lg);
   opacity: 0;
   visibility: hidden;
-  transition: all 0.25s ease;
+  transition: opacity 0.22s ease, transform 0.22s ease, visibility 0.22s ease;
   z-index: 950;
 }
 
@@ -448,35 +459,68 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 .nav-dd-item {
   display: flex;
-  gap: 12px;
-  padding: 12px;
+  align-items: center;
+  gap: 13px;
+  padding: 10px 12px;
+  border-radius: 8px;
   transition: background-color 0.2s ease;
 }
 
 .nav-dd-item:hover { background-color: var(--beyot-surface-alt); }
 
 .nav-dd-ic {
-  width: 40px;
-  height: 40px;
+  width: 42px;
+  height: 42px;
   flex-shrink: 0;
-  background-color: var(--beyot-dark);
+  border-radius: 9px;
+  background: linear-gradient(135deg, #070B24 0%, #151E52 100%);
+  border: 1px solid rgba(247, 168, 35, 0.28);
   color: var(--beyot-amber);
-  display: grid;
-  place-items: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 14px -6px rgba(7, 11, 36, 0.45);
+  transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
+
+.nav-dd-ic svg {
+  width: 20px;
+  height: 20px;
+  display: block;
+  flex-shrink: 0;
+}
+
+.nav-dd-item:hover .nav-dd-ic {
+  background: var(--beyot-grad);
+  border-color: transparent;
+  color: #FFFFFF;
+  transform: scale(1.04);
+}
+
+.nav-dd-copy {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
 }
 
 .nav-dd-item strong {
   display: block;
   font-family: var(--font-heading);
   font-size: 13.5px;
+  font-weight: 600;
   color: var(--beyot-dark);
+  line-height: 1.3;
+  transition: color 0.2s ease;
 }
 
-.nav-dd-item span {
+.nav-dd-item:hover strong { color: var(--beyot-accent); }
+
+.nav-dd-desc {
   display: block;
   font-size: 12px;
   color: var(--beyot-muted);
   line-height: 1.35;
+  margin-top: 2px;
 }
 
 .header-cta { flex-shrink: 0; }
@@ -658,9 +702,8 @@ ul { margin: 0; padding: 0; list-style: none; }
   align-items: center;
   flex-wrap: wrap;
   gap: 16px;
-  background-color: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  backdrop-filter: blur(8px);
+  background-color: rgba(7, 11, 36, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.16);
   color: #FFFFFF;
   padding: 10px 18px;
   font-size: 13px;
@@ -672,10 +715,9 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 /* Right Glassmorphic Consultation Card */
 .hero-talk-card {
-  background: rgba(14, 20, 56, 0.72);
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(11, 17, 48, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.16);
   border-top: 3px solid var(--beyot-accent);
-  backdrop-filter: blur(16px);
   color: #FFFFFF;
   padding: 28px;
   box-shadow: var(--shadow-lg);
@@ -977,18 +1019,28 @@ textarea.form-control { height: auto; min-height: 118px; padding: 12px 14px; res
 }
 
 .service-icon-box {
-  width: 54px;
-  height: 54px;
-  background-color: var(--beyot-dark);
+  width: 56px;
+  height: 56px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #070B24 0%, #151E52 100%);
+  border: 1px solid rgba(247, 168, 35, 0.25);
   color: var(--beyot-amber);
   display: flex;
   align-items: center;
   justify-content: center;
+  box-shadow: 0 8px 18px -6px rgba(7, 11, 36, 0.35);
   transition: var(--transition);
+}
+
+.service-icon-box svg {
+  width: 24px;
+  height: 24px;
+  display: block;
 }
 
 .service-card:hover .service-icon-box {
   background: var(--beyot-grad);
+  border-color: transparent;
   color: #FFFFFF;
 }
 
