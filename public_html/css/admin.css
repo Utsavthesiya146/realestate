@@ -184,21 +184,6 @@
   padding: 28px;
 }
 
-.admin-notice {
-  background-color: #FFFBEB;
-  border: 1px solid #FDE68A;
-  border-left: 4px solid var(--beyot-amber);
-  padding: 14px 18px;
-  font-size: 13.5px;
-  color: #78350F;
-  margin-bottom: 24px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 12px;
-}
-
 .kpi-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);

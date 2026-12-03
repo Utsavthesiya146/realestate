@@ -47,7 +47,7 @@
       localStorage.setItem(CMS_KEY, JSON.stringify(cmsData));
       window.NAMMA_BHOOMI_DATA = JSON.parse(JSON.stringify(cmsData));
     } catch (_) {
-      toast('Storage quota exceeded — export JSON or site-data.js.');
+      toast('Browser storage limit reached — please reduce image data or reset defaults.');
       return;
     }
     updateBadges();
@@ -605,18 +605,6 @@
     else if (COLLECTION_CONFIG[activeTab]) renderCollectionTab(host, activeTab);
   }
 
-  function downloadFile(filename, content, type) {
-    const blob = new Blob([content], { type });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = filename;
-    document.body.appendChild(a);
-    a.click();
-    document.body.removeChild(a);
-    URL.revokeObjectURL(url);
-  }
-
   function showDashboard() {
     document.getElementById('admin-login-screen').style.display = 'none';
     document.getElementById('admin-shell').classList.add('active');
@@ -658,34 +646,6 @@
 
     document.getElementById('admin-modal-close')?.addEventListener('click', () => {
       document.getElementById('admin-modal')?.classList.remove('open');
-    });
-
-    document.getElementById('download-site-data-btn')?.addEventListener('click', () => {
-      const code = `/**\n * Namma Bhoomi Properties — Generated via Admin CMS Panel\n */\nwindow.NAMMA_BHOOMI_DATA = ${JSON.stringify(cmsData, null, 2)};\n\nwindow.NAMMA_BHOOMI_DEFAULTS = JSON.parse(JSON.stringify(window.NAMMA_BHOOMI_DATA));\ntry {\n  if (typeof localStorage !== 'undefined') {\n    const savedCms = localStorage.getItem('nb_cms_data');\n    if (savedCms) {\n      const parsed = JSON.parse(savedCms);\n      if (parsed && typeof parsed === 'object') {\n        Object.keys(parsed).forEach(key => {\n          if (key === 'company' && parsed.company) window.NAMMA_BHOOMI_DATA.company = Object.assign({}, window.NAMMA_BHOOMI_DATA.company, parsed.company);\n          else if (Array.isArray(parsed[key])) window.NAMMA_BHOOMI_DATA[key] = parsed[key];\n        });\n      }\n    }\n  }\n} catch (_) {}\n`;
-      downloadFile('site-data.js', code, 'application/javascript');
-      toast('Downloaded site-data.js — upload to public_html/js/site-data.js!');
-    });
-
-    document.getElementById('export-json-btn')?.addEventListener('click', () => {
-      downloadFile('nammabhoomi-cms-backup.json', JSON.stringify(cmsData, null, 2), 'application/json');
-      toast('Exported CMS backup JSON.');
-    });
-
-    document.getElementById('import-json-input')?.addEventListener('change', async e => {
-      const file = e.target.files?.[0];
-      if (!file) return;
-      try {
-        const parsed = JSON.parse(await file.text());
-        if (parsed && parsed.company && Array.isArray(parsed.services)) {
-          cmsData = parsed;
-          persistCms('Imported JSON backup and applied to website!');
-        } else {
-          toast('Invalid CMS JSON file.');
-        }
-      } catch (_) {
-        toast('Could not parse JSON file.');
-      }
-      e.target.value = '';
     });
 
     document.getElementById('reset-defaults-btn')?.addEventListener('click', () => {

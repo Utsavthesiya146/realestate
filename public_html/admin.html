@@ -87,22 +87,11 @@
           <span style="font-size:12.5px;color:var(--beyot-muted)">Manage every section, service, listing, social link &amp; inquiry</span>
         </div>
         <div class="admin-topbar-actions">
-          <button type="button" id="download-site-data-btn" class="btn btn-primary btn-sm">Download site-data.js</button>
-          <button type="button" id="export-json-btn" class="btn btn-dark btn-sm">Export JSON</button>
-          <label class="btn btn-outline btn-sm" style="margin:0;cursor:pointer">
-            Import JSON <input type="file" id="import-json-input" accept=".json" style="display:none" />
-          </label>
           <button type="button" id="reset-defaults-btn" class="btn btn-danger btn-sm">Reset Defaults</button>
         </div>
       </header>
 
       <div class="admin-content">
-        <div class="admin-notice">
-          <span>
-            <strong>Live CMS Storage + Permanent Publish:</strong> Edits save immediately for live preview in this browser. To publish changes permanently to all visitors on <strong>Vercel / Hostinger</strong>, click <strong>Download site-data.js</strong> and replace <code>public_html/js/site-data.js</code>.
-          </span>
-        </div>
-
         <div id="admin-tab-body"></div>
       </div>
     </div>

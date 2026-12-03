@@ -28,15 +28,15 @@ This repository includes `vercel.json` configured with `"outputDirectory": "publ
 Open **`/admin`** (e.g. `https://nammabhoomiproperties.vercel.app/admin` or `/admin.html`) to manage the entire website from one dashboard:
 - **Default Login:** `admin@nammabhoomiproperties.com` / `NammaAdmin@2026`
 - **Manage:** Company & Social Media Icons, Hero Slides, Services, Properties, Gallery, Blogs & Guides, Testimonials, FAQs, and Client Inquiries / Owner Submissions.
-- **Live & Permanent Publishing:** Changes preview immediately in your browser via `localStorage`. Click **Download site-data.js** inside `/admin` and replace `public_html/js/site-data.js` to publish updates permanently to all visitors on Vercel/Hostinger.
+- **Live CMS Preview:** Edits made inside `/admin` save immediately to browser `localStorage` for instant preview across all pages; use **Reset Defaults** to restore default repository content.
 
-All company details, services, property listings, team profiles, and gallery items are stored in `public_html/js/site-data.js`.
+All company details, services, property listings, blogs, and gallery items are stored in `public_html/js/site-data.js`.
 
 ## 4. Migrated Pages
 
 | Original URL | New Page | Purpose |
 |---|---|---|
-| `/` | `index.html` | Beyot Hero Slider, Search Tabs, Services, Featured Listings, EMI Calculator, Team & Testimonials |
+| `/` | `index.html` | Beyot Hero Slider, Search Tabs, Services, Featured Listings, EMI Calculator & Testimonials |
 | `/services/` | `services.html` | Core Real Estate Services & Execution Process |
 | `/about-us/` | `about-us.html` | Our Story, Vision, Mission & Values |
 | `/gallery/` | `gallery.html` | Filterable Portfolio Gallery + Lightbox |
