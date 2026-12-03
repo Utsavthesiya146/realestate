@@ -4,12 +4,23 @@
 (function () {
   const CMS_KEY = 'nb_cms_data';
   const AUTH_KEY = 'nb_admin_auth';
+  const EMAIL_KEY = 'nb_admin_email';
   const PASS_KEY = 'nb_admin_pass';
   const INQ_KEY = 'nb_inquiries';
   const SUB_KEY = 'nb_submissions';
 
-  const ADMIN_EMAIL = 'admin@nammabhoomiproperties.com';
+  const DEFAULT_EMAIL = 'admin@nammabhoomiproperties.com';
   const DEFAULT_PASS = 'NammaAdmin@2026';
+
+  function getAdminEmail() {
+    try { return (localStorage.getItem(EMAIL_KEY) || DEFAULT_EMAIL).trim().toLowerCase(); }
+    catch (_) { return DEFAULT_EMAIL; }
+  }
+
+  function getAdminPass() {
+    try { return localStorage.getItem(PASS_KEY) || DEFAULT_PASS; }
+    catch (_) { return DEFAULT_PASS; }
+  }
 
   const AVAILABLE_IMAGES = [
     'assets/images/hero-villa-1.jpg',
@@ -148,10 +159,10 @@
         if (f.type === 'checkbox') out[f.name] = el.checked;
         else if (f.type === 'number') out[f.name] = Number(el.value) || 0;
         else if (f.isList) out[f.name] = el.value.split('\n').map(s => s.trim()).filter(Boolean);
+        else if (f.type === 'password') out[f.name] = el.value;
         else out[f.name] = el.value.trim();
       });
-      onSave(out);
-      modal.classList.remove('open');
+      if (onSave(out) !== false) modal.classList.remove('open');
     };
     modal.classList.add('open');
   }
@@ -321,8 +332,11 @@
 
       <div class="admin-card">
         <div class="admin-card-head">
-          <h2>Quick Website Management</h2>
-          <button type="button" class="btn btn-dark btn-xs" id="change-pass-btn">Change Admin Password</button>
+          <div>
+            <h2>Quick Website Management</h2>
+            <span style="font-size:12.5px;color:var(--beyot-muted)">Current Login ID: <strong>${escapeHtml(getAdminEmail())}</strong></span>
+          </div>
+          <button type="button" class="btn btn-dark btn-xs" id="change-pass-btn">Change Login ID &amp; Password</button>
         </div>
         <p style="color:var(--beyot-muted);font-size:14.5px">
           From this panel you control <strong>100% of Namma Bhoomi Properties</strong>: Company address, phone &amp; Social Media links, Hero slides, Services (Homes for Sale, Commercial, Construction, Property Management, etc.), Property Listings, Gallery photos, Blogs &amp; Guides, Testimonials, FAQs, and Customer Leads.
@@ -339,15 +353,32 @@
 
     host.querySelectorAll('[data-jump]').forEach(b => b.addEventListener('click', () => switchTab(b.getAttribute('data-jump'))));
     document.getElementById('change-pass-btn')?.addEventListener('click', () => {
-      openModal('Change Admin Password', [
-        { name: 'newPass', label: 'New Password (min 6 characters)', type: 'password', required: true }
-      ], {}, vals => {
-        if (vals.newPass && vals.newPass.length >= 6) {
-          localStorage.setItem(PASS_KEY, vals.newPass);
-          toast('Admin password updated!');
-        } else {
-          toast('Password must be at least 6 characters.');
+      openModal('Change Admin Login ID & Password', [
+        { name: 'newEmail', label: 'Admin Login Email / ID (min 3 characters)', required: true },
+        { name: 'newPass', label: 'New Password (min 6 chars — leave blank to keep current)', type: 'password' },
+        { name: 'confirmPass', label: 'Confirm New Password', type: 'password' }
+      ], { newEmail: getAdminEmail(), newPass: '', confirmPass: '' }, vals => {
+        const cleanId = String(vals.newEmail || '').trim().toLowerCase();
+        if (cleanId.length < 3) {
+          toast('Login Email / ID must be at least 3 characters.');
+          return false;
         }
+        const newPass = String(vals.newPass || '');
+        const confirmPass = String(vals.confirmPass || '');
+        if (newPass) {
+          if (newPass.length < 6) {
+            toast('New password must be at least 6 characters.');
+            return false;
+          }
+          if (newPass !== confirmPass) {
+            toast('New password and confirmation do not match.');
+            return false;
+          }
+          try { localStorage.setItem(PASS_KEY, newPass); } catch (_) {}
+        }
+        try { localStorage.setItem(EMAIL_KEY, cleanId); } catch (_) {}
+        renderActiveTab();
+        toast(newPass ? 'Admin Login ID & Password updated!' : 'Admin Login ID updated!');
       });
     });
   }
@@ -725,17 +756,11 @@
     const isAuth = (() => { try { return sessionStorage.getItem(AUTH_KEY) === '1'; } catch (_) { return false; } })();
     if (isAuth) showDashboard();
 
-    document.getElementById('fill-demo-creds')?.addEventListener('click', () => {
-      document.getElementById('admin-email').value = ADMIN_EMAIL;
-      document.getElementById('admin-pass').value = localStorage.getItem(PASS_KEY) || DEFAULT_PASS;
-    });
-
     document.getElementById('admin-login-form')?.addEventListener('submit', e => {
       e.preventDefault();
       const email = document.getElementById('admin-email').value.trim().toLowerCase();
       const pass = document.getElementById('admin-pass').value;
-      const expectedPass = (() => { try { return localStorage.getItem(PASS_KEY) || DEFAULT_PASS; } catch (_) { return DEFAULT_PASS; } })();
-      if (email === ADMIN_EMAIL && pass === expectedPass) {
+      if (email === getAdminEmail() && pass === getAdminPass()) {
         try { sessionStorage.setItem(AUTH_KEY, '1'); } catch (_) {}
         document.getElementById('admin-login-error').classList.remove('show');
         showDashboard();

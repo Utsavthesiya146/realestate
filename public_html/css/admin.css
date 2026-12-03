@@ -43,15 +43,6 @@
   object-fit: cover;
 }
 
-.admin-demo-hint {
-  margin-top: 16px;
-  padding: 12px 14px;
-  background-color: var(--beyot-surface-alt);
-  border: 1px dashed #D5D0C5;
-  font-size: 12.5px;
-  color: var(--beyot-muted);
-}
-
 .admin-error {
   display: none;
   margin-top: 12px;
@@ -331,6 +322,9 @@
 
 @media (max-width: 600px) {
   .kpi-grid { grid-template-columns: 1fr; }
-  .admin-content { padding: 18px; }
+  .admin-content { padding: 16px; }
+  .admin-login-card { padding: 26px 20px; }
+  .admin-topbar { padding: 14px 16px; }
+  .admin-card { padding: 18px 16px; }
 }
 

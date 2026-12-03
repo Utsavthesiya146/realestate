@@ -27,25 +27,19 @@
 
       <form id="admin-login-form" class="emi-form">
         <div class="form-field">
-          <label for="admin-email">Admin Email</label>
-          <input id="admin-email" type="email" class="form-control" required placeholder="admin@nammabhoomiproperties.com" />
+          <label for="admin-email">Admin Email / ID</label>
+          <input id="admin-email" type="text" class="form-control" required placeholder="Enter admin email or ID" autocomplete="username" />
         </div>
         <div class="form-field">
           <label for="admin-pass">Password</label>
-          <input id="admin-pass" type="password" class="form-control" required placeholder="Enter admin password" />
+          <input id="admin-pass" type="password" class="form-control" required placeholder="Enter admin password" autocomplete="current-password" />
         </div>
         <button type="submit" class="btn btn-primary" style="width:100%">Sign In to Admin Panel</button>
-        <div id="admin-login-error" class="admin-error">Invalid email or password. Please check your credentials.</div>
+        <div id="admin-login-error" class="admin-error">Invalid email / ID or password. Please check your credentials.</div>
       </form>
 
-      <div class="admin-demo-hint">
-        <strong>Default Access:</strong><br />
-        Email: <code>admin@nammabhoomiproperties.com</code><br />
-        Password: <code>NammaAdmin@2026</code>
-        <div style="margin-top:8px">
-          <button type="button" id="fill-demo-creds" class="btn btn-outline btn-xs">Auto-Fill Credentials</button>
-          <a href="index.html" class="btn btn-dark btn-xs" style="margin-left:6px">Back to Website</a>
-        </div>
+      <div style="text-align:center;margin-top:18px">
+        <a href="index.html" style="font-size:13px;font-weight:600;color:var(--beyot-muted)">← Back to Website</a>
       </div>
     </div>
   </section>

@@ -148,7 +148,7 @@
           const isActive = page === item.href || (item.dropdown && isServiceChild);
           return `<li><a href="${item.href}" class="${isActive ? 'active' : ''}">${item.label}</a></li>`;
         })
-        .join('') + '<li><a href="properties.html">Properties &amp; Listings</a></li><li><a href="admin.html">Admin Panel</a></li>';
+        .join('') + '<li><a href="properties.html">Properties &amp; Listings</a></li>';
 
       topBarHost.innerHTML = `
         <div class="top-bar">
@@ -163,7 +163,6 @@
               <a href="properties.html?favorites=1" class="top-bar-link" id="fav-header-link">
                 ${ICONS.heart} <span>Saved</span> <span class="badge-count" id="fav-count-badge">${favCount}</span>
               </a>
-              <a href="admin.html" class="top-bar-link" style="color:var(--beyot-amber)">Admin</a>
             </div>
           </div>
         </div>
@@ -236,7 +235,6 @@
                 <li><a href="gallery.html">Gallery</a></li>
                 <li><a href="blogs.html">Blogs &amp; Insights</a></li>
                 <li><a href="contact-us.html">Contact Us</a></li>
-                <li><a href="admin.html">Admin Panel</a></li>
               </ul>
             </div>
             <div>
