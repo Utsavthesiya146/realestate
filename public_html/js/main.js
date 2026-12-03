@@ -1,5 +1,5 @@
 /**
- * Namma Bhoomi Properties — Beyot Theme UI Controller & Shared Components
+ * Namma Bhoomi Properties — Flagship Beyot + Brand Navy UI Controller
  */
 (function () {
   const DATA = window.NAMMA_BHOOMI_DATA;
@@ -12,14 +12,15 @@
     phone: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>',
     mail: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>',
     pin: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>',
-    home: '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>',
-    building: '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="16" height="20" x="4" y="2" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/></svg>',
-    clipboard: '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="8" height="4" x="8" y="2" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>',
-    chart: '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>',
-    key: '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg>',
-    shield: '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>',
-    construction: '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 12-8.373 8.373a1 1 0 1 1-3-3L12 9"/><path d="m18 15 4-4"/><path d="m21.5 11.5-1.914-1.914A2 2 0 0 1 19 8.172V7l-2.26-2.26a6 6 0 0 0-4.202-1.756L9 2.96l.92.82A6.18 6.18 0 0 1 12 8.4V10l2 2h1.172a2 2 0 0 1 1.414.586L18.5 14.5"/></svg>',
-    management: '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="18" height="14" x="3" y="7" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M12 12v.01"/><path d="M3 13a20 20 0 0 0 18 0"/></svg>',
+    clock: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>',
+    home: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>',
+    building: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="16" height="20" x="4" y="2" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/></svg>',
+    clipboard: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="8" height="4" x="8" y="2" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>',
+    chart: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>',
+    key: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg>',
+    shield: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>',
+    construction: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 12-8.373 8.373a1 1 0 1 1-3-3L12 9"/><path d="m18 15 4-4"/><path d="m21.5 11.5-1.914-1.914A2 2 0 0 1 19 8.172V7l-2.26-2.26a6 6 0 0 0-4.202-1.756L9 2.96l.92.82A6.18 6.18 0 0 1 12 8.4V10l2 2h1.172a2 2 0 0 1 1.414.586L18.5 14.5"/></svg>',
+    management: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="18" height="14" x="3" y="7" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M12 12v.01"/><path d="M3 13a20 20 0 0 0 18 0"/></svg>',
     check: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg>',
     search: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>',
     area: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 3H3v18h18V3z"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/></svg>',
@@ -30,24 +31,19 @@
     compare: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m16 3 4 4-4 4"/><path d="M20 7H4"/><path d="m8 21-4-4 4-4"/><path d="M4 17h16"/></svg>',
     user: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>',
     arrowRight: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>',
+    chevronDown: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg>',
     whatsapp: '<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12.03 2a10 10 0 0 0-8.57 15.16L2 22l5-1.31A10 10 0 1 0 12.03 2Zm5.8 14.12c-.24.68-1.42 1.3-1.97 1.38-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.73-.64-3.04-1.31-5.02-4.38-5.17-4.58-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.27-.3.6-.38.8-.38h.58c.18 0 .43-.07.67.51.25.6.85 2.08.92 2.23.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.3.31-.13.61.18.3.78 1.29 1.67 2.09 1.15 1.02 2.11 1.34 2.41 1.49.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.22.58.35.07.12.07.72-.17 1.4Z"/></svg>',
     chevronUp: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m18 15-6-6-6 6"/></svg>'
   };
 
   function getStoredIds(key) {
-    try {
-      return JSON.parse(localStorage.getItem(key) || '[]');
-    } catch (_) {
-      return [];
-    }
+    try { return JSON.parse(localStorage.getItem(key) || '[]'); }
+    catch (_) { return []; }
   }
 
   function setStoredIds(key, ids) {
-    try {
-      localStorage.setItem(key, JSON.stringify(ids));
-    } catch (_) {
-      // Ignore storage quota issues
-    }
+    try { localStorage.setItem(key, JSON.stringify(ids)); }
+    catch (_) { /* Ignore quota issues */ }
   }
 
   function currentPageName() {
@@ -61,7 +57,7 @@
     const favCount = getStoredIds(STORAGE_FAVS).length;
     const navItems = [
       { label: 'Home', href: 'index.html' },
-      { label: 'Services', href: 'services.html' },
+      { label: 'Services', href: 'services.html', dropdown: true },
       { label: 'Properties', href: 'properties.html' },
       { label: 'About Us', href: 'about-us.html' },
       { label: 'Team', href: 'team.html' },
@@ -74,6 +70,31 @@
       const linksHtml = navItems
         .map(item => {
           const isActive = page === item.href || (page === 'property-details.html' && item.href === 'properties.html');
+          if (item.dropdown) {
+            return `
+              <li class="nav-dropdown">
+                <a href="${item.href}" class="nav-link ${isActive ? 'active' : ''}">${item.label} ${ICONS.chevronDown}</a>
+                <div class="nav-dropdown-menu">
+                  <a href="services.html#construction-detail" class="nav-dd-item">
+                    <span class="nav-dd-ic">${ICONS.construction}</span>
+                    <span><strong>Construction</strong><span>Homes, villas &amp; commercial builds, turnkey</span></span>
+                  </a>
+                  <a href="services.html#management-detail" class="nav-dd-item">
+                    <span class="nav-dd-ic">${ICONS.management}</span>
+                    <span><strong>Property Management</strong><span>Tenants, rent, repairs &amp; NRI care</span></span>
+                  </a>
+                  <a href="properties.html" class="nav-dd-item">
+                    <span class="nav-dd-ic">${ICONS.home}</span>
+                    <span><strong>Buy, Sell &amp; Commercial</strong><span>Verified Bengaluru listings &amp; free appraisals</span></span>
+                  </a>
+                  <a href="services.html" class="nav-dd-item">
+                    <span class="nav-dd-ic">${ICONS.clipboard}</span>
+                    <span><strong>View All 8 Services</strong><span>Full real estate &amp; advisory catalog</span></span>
+                  </a>
+                </div>
+              </li>
+            `;
+          }
           return `<li><a href="${item.href}" class="nav-link ${isActive ? 'active' : ''}">${item.label}</a></li>`;
         })
         .join('');
@@ -91,17 +112,18 @@
             <div class="top-bar-info">
               <a class="top-bar-item" href="${DATA.company.phoneHref}">${ICONS.phone}<span>${DATA.company.phone}</span></a>
               <a class="top-bar-item" href="mailto:${DATA.company.email}">${ICONS.mail}<span>${DATA.company.email}</span></a>
-              <span class="top-bar-item">${ICONS.pin}<span>Laggere, Bengaluru - 560 058</span></span>
+              <span class="top-bar-item">${ICONS.clock}<span>${DATA.company.hours}</span></span>
+              <span class="top-bar-item">${ICONS.pin}<span>Laggere, Bengaluru 560058</span></span>
             </div>
             <div class="top-bar-actions">
               <a href="properties.html?favorites=1" class="top-bar-link" id="fav-header-link">
                 ${ICONS.heart} <span>Saved</span> <span class="badge-count" id="fav-count-badge">${favCount}</span>
               </a>
-              <a href="submit-property.html" class="top-bar-link">Register / List Property</a>
+              <a href="submit-property.html" class="top-bar-link">List Property</a>
             </div>
           </div>
         </div>
-        <header class="site-header">
+        <header class="site-header" id="site-header-bar">
           <div class="container header-inner">
             <a href="index.html" class="brand-logo" aria-label="${DATA.company.name}">
               <img src="${DATA.company.logo}" alt="${DATA.company.name} Logo" class="brand-logo-img" />
@@ -113,14 +135,14 @@
             <nav class="main-nav" aria-label="Primary Navigation">
               <ul class="nav-list">${linksHtml}</ul>
             </nav>
-            <a href="submit-property.html" class="btn btn-primary btn-sm header-cta">Submit Property</a>
+            <a href="contact-us.html" class="btn btn-primary btn-sm header-cta">Get Free Quote</a>
             <button type="button" class="mobile-menu-toggle" id="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" x2="21" y1="6" y2="6"/><line x1="3" x2="21" y1="12" y2="12"/><line x1="3" x2="21" y1="18" y2="18"/></svg>
             </button>
           </div>
           <div class="mobile-nav-drawer" id="mobile-nav-drawer">
             <ul class="mobile-nav-list">${mobileLinksHtml}</ul>
-            <a href="submit-property.html" class="btn btn-primary" style="width:100%">Submit Your Property</a>
+            <a href="contact-us.html" class="btn btn-primary" style="width:100%">Get Free Quote</a>
           </div>
         </header>
       `;
@@ -132,6 +154,13 @@
           const open = drawer.classList.toggle('open');
           menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
         });
+      }
+
+      const hdrBar = document.getElementById('site-header-bar');
+      if (hdrBar) {
+        window.addEventListener('scroll', () => {
+          hdrBar.classList.toggle('scrolled', window.scrollY > 12);
+        }, { passive: true });
       }
     }
 
@@ -145,15 +174,15 @@
                 <img src="${DATA.company.logo}" alt="${DATA.company.name}" class="brand-logo-img" />
                 <div class="brand-logo-text">
                   <span class="brand-name" style="color:#fff">Namma <span>Bhoomi</span></span>
-                  <span class="brand-sub" style="color:#bababa">Properties</span>
+                  <span class="brand-sub">Properties</span>
                 </div>
               </a>
-              <p style="color:#bdbdbd;line-height:1.7">
-                Trusted residential and commercial real estate consultancy in Bengaluru, delivering verified properties, free appraisals, and transparent advisory with zero hidden fees.
+              <p style="color:#C1C5DB;line-height:1.7">
+                We build homes the way we would build our own, verify clear titles for buyers &amp; investors, and look after properties long after handover across Bengaluru.
               </p>
             </div>
             <div>
-              <h4 class="footer-widget-title">Quick Links</h4>
+              <h4 class="footer-widget-title">Explore</h4>
               <ul class="footer-links">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about-us.html">About Us</a></li>
@@ -171,26 +200,18 @@
               </ul>
             </div>
             <div>
-              <h4 class="footer-widget-title">Office Address</h4>
-              <div class="footer-contact-row">
-                ${ICONS.pin}
-                <span>${DATA.company.fullAddress}</span>
-              </div>
-              <div class="footer-contact-row">
-                ${ICONS.phone}
-                <a href="${DATA.company.phoneHref}">${DATA.company.phone}</a>
-              </div>
-              <div class="footer-contact-row">
-                ${ICONS.mail}
-                <a href="mailto:${DATA.company.email}">${DATA.company.email}</a>
-              </div>
+              <h4 class="footer-widget-title">Reach Us</h4>
+              <div class="footer-contact-row">${ICONS.pin}<span>${DATA.company.fullAddress}</span></div>
+              <div class="footer-contact-row">${ICONS.phone}<a href="${DATA.company.phoneHref}">${DATA.company.phone}</a></div>
+              <div class="footer-contact-row">${ICONS.mail}<a href="mailto:${DATA.company.email}">${DATA.company.email}</a></div>
+              <div class="footer-contact-row">${ICONS.clock}<span>${DATA.company.hours}</span></div>
               <a href="submit-property.html" class="btn btn-primary btn-sm" style="margin-top:8px">List Your Property</a>
             </div>
           </div>
           <div class="footer-bottom">
             <div class="container footer-bottom-inner">
               <span>${DATA.company.copyright}</span>
-              <span>Migrated to Beyot Real Estate Theme Architecture</span>
+              <span>Real Estate • Construction • Property Management • Bengaluru</span>
             </div>
           </div>
         </footer>
@@ -213,7 +234,7 @@
           </div>
         </div>
         <div class="floating-actions">
-          <a class="float-btn float-whatsapp" href="https://wa.me/${DATA.company.whatsapp}?text=Hello%20Namma%20Bhoomi%20Properties,%20I%20would%20like%20assistance%20with%20a%20property." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+          <a class="float-btn float-whatsapp" href="https://wa.me/${DATA.company.whatsapp}?text=Hello%20Namma%20Bhoomi%20Properties,%20I%20would%20like%20assistance." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
             ${ICONS.whatsapp}
           </a>
           <button type="button" class="float-btn float-top" id="back-to-top" aria-label="Back to top">
@@ -229,9 +250,7 @@
   function initCompareAndFloating() {
     const topBtn = document.getElementById('back-to-top');
     if (topBtn) {
-      window.addEventListener('scroll', () => {
-        topBtn.classList.toggle('visible', window.scrollY > 360);
-      });
+      window.addEventListener('scroll', () => topBtn.classList.toggle('visible', window.scrollY > 360), { passive: true });
       topBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
     }
 
@@ -255,8 +274,8 @@
               <tr><th>Type</th>${items.map(p => `<td>${p.typeLabel}</td>`).join('')}</tr>
               <tr><th>Locality</th>${items.map(p => `<td>${p.locality}</td>`).join('')}</tr>
               <tr><th>Area</th>${items.map(p => `<td>${p.sqft.toLocaleString()} Sq Ft</td>`).join('')}</tr>
-              <tr><th>Beds / Rooms</th>${items.map(p => `<td>${p.beds || 'N/A'}</td>`).join('')}</tr>
-              <tr><th>Bathrooms</th>${items.map(p => `<td>${p.baths || 'N/A'}</td>`).join('')}</tr>
+              <tr><th>Beds / Cabins</th>${items.map(p => `<td>${p.beds || 'Open Plot'}</td>`).join('')}</tr>
+              <tr><th>Bathrooms</th>${items.map(p => `<td>${p.baths || 'A-Khata'}</td>`).join('')}</tr>
               <tr><th>Parking</th>${items.map(p => `<td>${p.parking}</td>`).join('')}</tr>
               <tr><th>Action</th>${items.map(p => `<td><a href="property-details.html?id=${p.id}" class="btn btn-primary btn-sm">View Details</a></td>`).join('')}</tr>
             </table>
@@ -267,15 +286,10 @@
     }
     if (closeBtn && modal) {
       closeBtn.addEventListener('click', () => modal.classList.remove('open'));
-      modal.addEventListener('click', e => {
-        if (e.target === modal) modal.classList.remove('open');
-      });
+      modal.addEventListener('click', e => { if (e.target === modal) modal.classList.remove('open'); });
     }
     if (clearBtn) {
-      clearBtn.addEventListener('click', () => {
-        setStoredIds(STORAGE_COMPARE, []);
-        refreshActionStates();
-      });
+      clearBtn.addEventListener('click', () => { setStoredIds(STORAGE_COMPARE, []); refreshActionStates(); });
     }
     refreshActionStates();
   }
@@ -285,14 +299,8 @@
     const cmp = getStoredIds(STORAGE_COMPARE);
     const favBadge = document.getElementById('fav-count-badge');
     if (favBadge) favBadge.textContent = String(favs.length);
-
-    document.querySelectorAll('[data-fav-id]').forEach(btn => {
-      btn.classList.toggle('active', favs.includes(btn.getAttribute('data-fav-id')));
-    });
-    document.querySelectorAll('[data-compare-id]').forEach(btn => {
-      btn.classList.toggle('active', cmp.includes(btn.getAttribute('data-compare-id')));
-    });
-
+    document.querySelectorAll('[data-fav-id]').forEach(btn => btn.classList.toggle('active', favs.includes(btn.getAttribute('data-fav-id'))));
+    document.querySelectorAll('[data-compare-id]').forEach(btn => btn.classList.toggle('active', cmp.includes(btn.getAttribute('data-compare-id'))));
     const bar = document.getElementById('compare-bar');
     const txt = document.getElementById('compare-bar-text');
     if (bar && txt) {
@@ -305,24 +313,14 @@
     const bedsLabel = p.type === 'Commercial' ? `${p.beds} Cabins` : (p.beds > 0 ? `${p.beds} Beds` : 'Corner Plot');
     const bathsLabel = p.baths > 0 ? `${p.baths} Baths` : 'A-Khata';
     return `
-      <article class="property-card ${listMode ? 'list-view' : ''}">
+      <article class="property-card reveal ${listMode ? 'list-view' : ''}">
         <div class="property-thumb">
-          <a href="property-details.html?id=${p.id}">
-            <img src="${p.image}" alt="${p.title}" loading="lazy" />
-          </a>
-          <div class="property-badge-left">
-            <span class="ribbon-tag">${p.badge}</span>
-          </div>
-          <div class="property-badge-right">
-            <span class="ribbon-status">${p.status}</span>
-          </div>
+          <a href="property-details.html?id=${p.id}"><img src="${p.image}" alt="${p.title}" loading="lazy" /></a>
+          <div class="property-badge-left"><span class="ribbon-tag">${p.badge}</span></div>
+          <div class="property-badge-right"><span class="ribbon-status">${p.status}</span></div>
           <div class="property-actions-overlay">
-            <button type="button" class="card-icon-btn" data-fav-id="${p.id}" title="Save to Favorites" aria-label="Save property">
-              ${ICONS.heart}
-            </button>
-            <button type="button" class="card-icon-btn" data-compare-id="${p.id}" title="Add to Compare" aria-label="Compare property">
-              ${ICONS.compare}
-            </button>
+            <button type="button" class="card-icon-btn" data-fav-id="${p.id}" title="Save to Favorites" aria-label="Save property">${ICONS.heart}</button>
+            <button type="button" class="card-icon-btn" data-compare-id="${p.id}" title="Add to Compare" aria-label="Compare property">${ICONS.compare}</button>
           </div>
         </div>
         <div class="property-body">
@@ -339,10 +337,10 @@
             <span>${p.posted}</span>
           </div>
           <div class="property-info-bar">
-            <div class="property-info-item" title="Area">${ICONS.area}<span>${p.sqft.toLocaleString()} Sq Ft</span></div>
-            <div class="property-info-item" title="Configuration">${ICONS.bed}<span>${bedsLabel}</span></div>
-            <div class="property-info-item" title="Bathrooms / Title">${ICONS.bath}<span>${bathsLabel}</span></div>
-            <div class="property-info-item" title="Parking">${ICONS.car}<span>${p.parking} Park</span></div>
+            <div class="property-info-item">${ICONS.area}<span>${p.sqft.toLocaleString()} Sq Ft</span></div>
+            <div class="property-info-item">${ICONS.bed}<span>${bedsLabel}</span></div>
+            <div class="property-info-item">${ICONS.bath}<span>${bathsLabel}</span></div>
+            <div class="property-info-item">${ICONS.car}<span>${p.parking} Park</span></div>
           </div>
         </div>
       </article>
@@ -364,13 +362,9 @@
       if (cmpBtn) {
         const id = cmpBtn.getAttribute('data-compare-id');
         let cmp = getStoredIds(STORAGE_COMPARE);
-        if (cmp.includes(id)) {
-          cmp = cmp.filter(x => x !== id);
-        } else if (cmp.length < 3) {
-          cmp = [...cmp, id];
-        } else {
-          cmp = [...cmp.slice(1), id];
-        }
+        if (cmp.includes(id)) cmp = cmp.filter(x => x !== id);
+        else if (cmp.length < 3) cmp = [...cmp, id];
+        else cmp = [...cmp.slice(1), id];
         setStoredIds(STORAGE_COMPARE, cmp);
         refreshActionStates();
       }
@@ -383,7 +377,7 @@
     const list = limit ? DATA.services.slice(0, limit) : DATA.services;
     host.innerHTML = list
       .map(s => `
-        <article class="service-card ${s.featured ? 'featured-service' : ''}" id="${s.id}">
+        <article class="service-card reveal ${s.featured ? 'featured-service' : ''}" id="${s.id}">
           <div>
             <div class="service-top-row">
               <div class="service-icon-box">${ICONS[s.icon] || ICONS.home}</div>
@@ -406,7 +400,7 @@
     if (!host) return;
     host.innerHTML = DATA.agents
       .map(a => `
-        <article class="agent-card">
+        <article class="agent-card reveal">
           <div class="agent-photo-wrap">
             <img src="${a.image}" alt="${a.name}" loading="lazy" />
             <span class="agent-role-badge">${a.role}</span>
@@ -433,7 +427,7 @@
         <div class="hero-slide ${idx === 0 ? 'active' : ''}" data-slide="${idx}">
           <img src="${s.image}" alt="${s.title}" class="hero-slide-bg" />
           <div class="hero-slide-overlay">
-            <div class="container">
+            <div class="container hero-grid">
               <div class="hero-card">
                 <div class="hero-card-meta">
                   <span class="hero-status-pill">${s.status}</span>
@@ -442,11 +436,9 @@
                 <h1>${s.title}</h1>
                 <p>${s.description}</p>
                 <div class="hero-card-footer">
-                  <div>
-                    <div class="hero-price">${s.price}</div>
-                    <div style="font-size:12px;color:#bababa">${s.priceNote}</div>
-                  </div>
+                  <span class="hero-price">${s.price}</span>
                   <a href="${s.ctaHref}" class="btn btn-primary">${s.ctaText} ${ICONS.arrowRight}</a>
+                  <a href="${s.secondaryHref}" class="btn btn-outline-white">${s.secondaryText}</a>
                 </div>
                 <div class="hero-specs-strip">
                   <span>${ICONS.area} ${s.area}</span>
@@ -455,6 +447,23 @@
                   <span>${ICONS.car} ${s.parking}</span>
                 </div>
               </div>
+              <aside class="hero-talk-card">
+                <h3>Talk to our team</h3>
+                <p class="sub">Free site visit &amp; property appraisal in Bengaluru. Same-day response.</p>
+                <div class="talk-row">
+                  <span class="talk-row-ic">${ICONS.phone}</span>
+                  <div><small>Call Directly</small><a href="${DATA.company.phoneHref}">${DATA.company.phone}</a></div>
+                </div>
+                <div class="talk-row">
+                  <span class="talk-row-ic">${ICONS.mail}</span>
+                  <div><small>Email</small><a href="mailto:${DATA.company.email}">${DATA.company.email}</a></div>
+                </div>
+                <div class="talk-row">
+                  <span class="talk-row-ic">${ICONS.pin}</span>
+                  <div><small>Visit Office</small><span>Rajiv Gandhi Nagara, Laggere, Bangalore 560058</span></div>
+                </div>
+                <a href="contact-us.html" class="btn btn-primary" style="width:100%;margin-top:14px">Book Free Site Visit ${ICONS.arrowRight}</a>
+              </aside>
             </div>
           </div>
         </div>
@@ -475,24 +484,117 @@
     let current = 0;
     const slides = host.querySelectorAll('.hero-slide');
     const dots = host.querySelectorAll('.hero-dot');
-
     function go(idx) {
       current = (idx + slides.length) % slides.length;
       slides.forEach((el, i) => el.classList.toggle('active', i === current));
       dots.forEach((el, i) => el.classList.toggle('active', i === current));
     }
-
     host.querySelector('#hero-prev').addEventListener('click', () => go(current - 1));
     host.querySelector('#hero-next').addEventListener('click', () => go(current + 1));
     dots.forEach(d => d.addEventListener('click', () => go(Number(d.getAttribute('data-dot')))));
-    setInterval(() => go(current + 1), 6500);
+    setInterval(() => go(current + 1), 7000);
+  }
+
+  function initDualCalculators() {
+    initEmiCalculator();
+
+    // Switch between EMI & Construction Estimator tabs
+    document.querySelectorAll('.calc-tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = btn.getAttribute('data-calc');
+        document.querySelectorAll('.calc-tab-btn').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.calc-panel').forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById(target)?.classList.add('active');
+      });
+    });
+
+    const cForm = document.getElementById('const-form');
+    if (cForm) {
+      const updateConst = () => {
+        const area = parseFloat(document.getElementById('const-area')?.value) || 1200;
+        const floors = parseFloat(document.getElementById('const-floors')?.value) || 2;
+        const pkg = parseFloat(document.getElementById('const-pkg')?.value) || 2100;
+        const builtUp = Math.round(area * floors * 0.85);
+        const total = builtUp * pkg;
+        const out = document.getElementById('const-cost-output');
+        const sub = document.getElementById('const-area-output');
+        if (out) out.textContent = `₹ ${total.toLocaleString('en-IN')}`;
+        if (sub) sub.textContent = `Est. Built-up Area: ${builtUp.toLocaleString('en-IN')} Sq Ft @ ₹ ${pkg.toLocaleString('en-IN')}/sq ft`;
+      };
+      cForm.addEventListener('submit', e => { e.preventDefault(); updateConst(); });
+      cForm.querySelectorAll('input, select').forEach(el => el.addEventListener('input', updateConst));
+      cForm.querySelectorAll('select').forEach(el => el.addEventListener('change', updateConst));
+      updateConst();
+    }
+  }
+
+  function initEmiCalculator() {
+    const form = document.getElementById('emi-form');
+    if (!form) return;
+    const calc = () => {
+      const price = parseFloat(document.getElementById('emi-price')?.value) || 8500000;
+      const downPct = parseFloat(document.getElementById('emi-down')?.value) || 20;
+      const years = parseFloat(document.getElementById('emi-years')?.value) || 20;
+      const rate = parseFloat(document.getElementById('emi-rate')?.value) || 8.5;
+      const principal = Math.max(0, price * (1 - downPct / 100));
+      const r = rate / 12 / 100;
+      const n = years * 12;
+      const emi = r > 0 ? (principal * r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1) : principal / n;
+      const out = document.getElementById('emi-monthly-output');
+      const loanOut = document.getElementById('emi-loan-output');
+      if (out) out.textContent = `₹ ${Math.round(emi).toLocaleString('en-IN')} / mo`;
+      if (loanOut) loanOut.textContent = `Loan Amount: ₹ ${Math.round(principal).toLocaleString('en-IN')}`;
+    };
+    form.addEventListener('submit', e => { e.preventDefault(); calc(); });
+    form.querySelectorAll('input').forEach(inp => inp.addEventListener('input', calc));
+    calc();
   }
 
   function initHomePage() {
     if (document.getElementById('hero-slider')) initHeroSlider();
+
+    // Flagship Divisions Split Spotlight
+    const flagshipHost = document.getElementById('home-flagship-split');
+    if (flagshipHost) {
+      flagshipHost.innerHTML = DATA.flagshipDivisions
+        .map(d => `
+          <article class="flagship-card reveal">
+            <div class="flagship-media">
+              <img src="${d.image}" alt="${d.title}" loading="lazy" />
+              <span class="flagship-num">${d.code}</span>
+            </div>
+            <div class="flagship-body">
+              <h3>${d.title}</h3>
+              <p>${d.summary}</p>
+              <div class="flagship-tags">${d.tags.map(t => `<span>${t}</span>`).join('')}</div>
+              <div class="flagship-footer">
+                <a href="${d.ctaHref}" class="service-link" style="padding-top:0;border-top:0">${d.ctaText} ${ICONS.arrowRight}</a>
+                <a href="contact-us.html?intent=${encodeURIComponent(d.title)}" class="btn btn-primary btn-sm">Get Free Quote</a>
+              </div>
+            </div>
+          </article>
+        `)
+        .join('');
+    }
+
+    // All 8 Services
     renderServices('home-services-grid');
 
-    // Search tabs & submit redirect to properties.html
+    // Trust Strip
+    const stripHost = document.getElementById('home-trust-strip');
+    if (stripHost) {
+      stripHost.innerHTML = DATA.trustStrip
+        .map(t => `
+          <div class="trust-strip-item reveal">
+            <div class="trust-strip-ic">${ICONS[t.icon] || ICONS.shield}</div>
+            <div><h4>${t.title}</h4><p>${t.description}</p></div>
+          </div>
+        `)
+        .join('');
+    }
+
+    // Search Bar
     const searchForm = document.getElementById('home-search-form');
     let activeStatus = 'All';
     document.querySelectorAll('#home-search-tabs .search-status-tab').forEach(tab => {
@@ -517,7 +619,7 @@
       });
     }
 
-    // Featured properties on Home
+    // Properties Grid
     const homePropsHost = document.getElementById('home-properties-grid');
     if (homePropsHost) {
       homePropsHost.innerHTML = DATA.properties.slice(0, 6).map(p => buildPropertyCard(p, false)).join('');
@@ -532,7 +634,7 @@
         .map(t => {
           const count = DATA.properties.filter(p => p.type === t.category).length;
           return `
-            <a href="properties.html?category=${encodeURIComponent(t.category)}" class="property-type-card">
+            <a href="properties.html?category=${encodeURIComponent(t.category)}" class="property-type-card reveal">
               <img src="${t.image}" alt="${t.name}" loading="lazy" />
               <div class="property-type-info">
                 <h3>${t.name}</h3>
@@ -544,22 +646,7 @@
         .join('');
     }
 
-    // Pillars
-    const pillarsHost = document.getElementById('home-pillars-grid');
-    if (pillarsHost) {
-      pillarsHost.innerHTML = DATA.pillars
-        .map(pl => `
-          <div class="pillar-card">
-            <div class="pillar-step">${pl.step}</div>
-            <h3>${pl.title}</h3>
-            <p>${pl.description}</p>
-            <a href="${pl.ctaHref}" class="btn btn-outline btn-sm">${pl.ctaText}</a>
-          </div>
-        `)
-        .join('');
-    }
-
-    // Trust Features
+    // Trust Features inside Dual Calculator Section
     const trustHost = document.getElementById('home-trust-grid');
     if (trustHost) {
       trustHost.innerHTML = DATA.trustFeatures
@@ -573,16 +660,30 @@
         .join('');
     }
 
-    // EMI / Mortgage Calculator (Beyot hallmark)
-    initEmiCalculator();
+    initDualCalculators();
 
-    // Agents & Testimonials
+    // 4-Step Process
+    const processHost = document.getElementById('home-process-grid');
+    if (processHost) {
+      processHost.innerHTML = DATA.processSteps
+        .map(st => `
+          <div class="process-step-card reveal">
+            <div class="process-num">${st.num}</div>
+            <h3>${st.title}</h3>
+            <p>${st.description}</p>
+          </div>
+        `)
+        .join('');
+    }
+
+    // Agents, Testimonials, Guides, FAQs
     renderAgents('home-agents-grid');
+
     const testHost = document.getElementById('home-testimonials-grid');
     if (testHost) {
       testHost.innerHTML = DATA.testimonials
         .map(t => `
-          <article class="testimonial-card">
+          <article class="testimonial-card reveal">
             <div class="testimonial-quote-mark">“</div>
             <p>${t.quote}</p>
             <div class="testimonial-author">${t.author}</div>
@@ -591,30 +692,38 @@
         `)
         .join('');
     }
-  }
 
-  function initEmiCalculator() {
-    const form = document.getElementById('emi-form');
-    if (!form) return;
-    const calc = () => {
-      const price = parseFloat(document.getElementById('emi-price')?.value) || 8500000;
-      const downPct = parseFloat(document.getElementById('emi-down')?.value) || 20;
-      const years = parseFloat(document.getElementById('emi-years')?.value) || 20;
-      const rate = parseFloat(document.getElementById('emi-rate')?.value) || 8.5;
+    const guidesHost = document.getElementById('home-guides-grid');
+    if (guidesHost) {
+      guidesHost.innerHTML = DATA.ownerGuides
+        .map(g => `
+          <article class="guide-card reveal">
+            <div class="guide-thumb">
+              <img src="${g.image}" alt="${g.title}" loading="lazy" />
+              <span class="guide-tag">${g.tag}</span>
+            </div>
+            <div class="guide-body">
+              <div class="guide-meta">${g.meta}</div>
+              <h3>${g.title}</h3>
+              <p>${g.summary}</p>
+              <a href="${g.ctaHref}" class="service-link">${g.ctaText} ${ICONS.arrowRight}</a>
+            </div>
+          </article>
+        `)
+        .join('');
+    }
 
-      const principal = Math.max(0, price * (1 - downPct / 100));
-      const r = rate / 12 / 100;
-      const n = years * 12;
-      const emi = r > 0 ? (principal * r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1) : principal / n;
-
-      const out = document.getElementById('emi-monthly-output');
-      const loanOut = document.getElementById('emi-loan-output');
-      if (out) out.textContent = `₹ ${Math.round(emi).toLocaleString('en-IN')} / mo`;
-      if (loanOut) loanOut.textContent = `Loan Amount: ₹ ${Math.round(principal).toLocaleString('en-IN')}`;
-    };
-    form.addEventListener('submit', e => { e.preventDefault(); calc(); });
-    form.querySelectorAll('input').forEach(inp => inp.addEventListener('input', calc));
-    calc();
+    const faqHost = document.getElementById('home-faq-list');
+    if (faqHost) {
+      faqHost.innerHTML = DATA.faqs
+        .map((f, i) => `
+          <details class="faq-item reveal" ${i === 0 ? 'open' : ''}>
+            <summary>${f.q}</summary>
+            <p>${f.a}</p>
+          </details>
+        `)
+        .join('');
+    }
   }
 
   function initPropertiesPage() {
@@ -637,7 +746,6 @@
     const budgetSelect = document.getElementById('filter-budget');
     const sortSelect = document.getElementById('filter-sort');
     const countLabel = document.getElementById('archive-count');
-
     if (qInput) qInput.value = state.q;
     if (catSelect) catSelect.value = state.category;
     if (budgetSelect) budgetSelect.value = state.maxPrice;
@@ -654,12 +762,8 @@
       });
     });
 
-    const viewGridBtn = document.getElementById('view-grid-btn');
-    const viewListBtn = document.getElementById('view-list-btn');
-    if (viewGridBtn && viewListBtn) {
-      viewGridBtn.addEventListener('click', () => { state.view = 'grid'; render(); });
-      viewListBtn.addEventListener('click', () => { state.view = 'list'; render(); });
-    }
+    document.getElementById('view-grid-btn')?.addEventListener('click', () => { state.view = 'grid'; render(); });
+    document.getElementById('view-list-btn')?.addEventListener('click', () => { state.view = 'list'; render(); });
 
     function render() {
       const favs = getStoredIds(STORAGE_FAVS);
@@ -674,7 +778,6 @@
         }
         return true;
       });
-
       if (state.sort === 'price-asc') items.sort((a, b) => a.priceNumeric - b.priceNumeric);
       if (state.sort === 'price-desc') items.sort((a, b) => b.priceNumeric - a.priceNumeric);
 
@@ -688,17 +791,15 @@
         ? items.map(p => buildPropertyCard(p, state.view === 'list')).join('')
         : `<div class="detail-box" style="grid-column:1/-1;text-align:center"><h3>No Matching Properties Found</h3><p>Try resetting filters or call ${DATA.company.phone} for off-market Bengaluru listings.</p><button type="button" class="btn btn-primary btn-sm" id="reset-filters-btn">Reset All Filters</button></div>`;
 
-      const resetBtn = document.getElementById('reset-filters-btn');
-      if (resetBtn) {
-        resetBtn.addEventListener('click', () => {
-          state = { status: 'All', category: 'All', q: '', maxPrice: 'All', sort: 'featured', favoritesOnly: false, view: state.view };
-          if (qInput) qInput.value = '';
-          if (catSelect) catSelect.value = 'All';
-          if (budgetSelect) budgetSelect.value = 'All';
-          document.querySelectorAll('#archive-status-tabs .search-status-tab').forEach(t => t.classList.toggle('active', t.getAttribute('data-status') === 'All'));
-          render();
-        });
-      }
+      document.getElementById('reset-filters-btn')?.addEventListener('click', () => {
+        state = { status: 'All', category: 'All', q: '', maxPrice: 'All', sort: 'featured', favoritesOnly: false, view: state.view };
+        if (qInput) qInput.value = '';
+        if (catSelect) catSelect.value = 'All';
+        if (budgetSelect) budgetSelect.value = 'All';
+        document.querySelectorAll('#archive-status-tabs .search-status-tab').forEach(t => t.classList.toggle('active', t.getAttribute('data-status') === 'All'));
+        render();
+      });
+      initRevealObserver();
       refreshActionStates();
     }
 
@@ -711,7 +812,6 @@
       render();
     });
     sortSelect?.addEventListener('change', () => { state.sort = sortSelect.value; render(); });
-
     bindCardActionClicks(gridHost);
     render();
   }
@@ -738,19 +838,16 @@
           <div style="font-size:13px;color:var(--beyot-muted)">${prop.priceUnit}</div>
         </div>
       </div>
-
       <div class="detail-layout">
         <div>
           <div class="detail-box" style="padding:18px">
             <img src="${prop.gallery[0]}" alt="${prop.title}" id="detail-main-img" class="detail-gallery-main" />
             <div class="detail-thumbs">${thumbs}</div>
           </div>
-
           <div class="detail-box">
             <h3>Property Description</h3>
             <p style="margin-bottom:0">${prop.description}</p>
           </div>
-
           <div class="detail-box">
             <h3>Property Specifications</h3>
             <div class="specs-table">
@@ -764,15 +861,11 @@
               <div class="specs-row"><span>Parking</span><strong>${prop.parking} Vehicles</strong></div>
             </div>
           </div>
-
           <div class="detail-box">
-            <h3>Key Features & Amenities</h3>
-            <div class="amenities-list">
-              ${prop.amenities.map(a => `<div class="amenity-item">${ICONS.check}<span>${a}</span></div>`).join('')}
-            </div>
+            <h3>Key Features &amp; Amenities</h3>
+            <div class="amenities-list">${prop.amenities.map(a => `<div class="amenity-item">${ICONS.check}<span>${a}</span></div>`).join('')}</div>
           </div>
         </div>
-
         <aside>
           <div class="detail-box" style="border-top:4px solid var(--beyot-accent)">
             <h3>Schedule a Site Visit</h3>
@@ -787,7 +880,6 @@
               <div class="form-alert" id="property-inquiry-alert">Thank you! Your site visit request for ${prop.title} has been received. Our consultant will call you on ${DATA.company.phone}.</div>
             </form>
           </div>
-
           <div class="emi-card">
             <h3>EMI Estimator</h3>
             <p class="emi-card-sub">Estimate monthly loan installment for this property.</p>
@@ -801,11 +893,9 @@
               <button type="submit" class="btn btn-dark">Calculate EMI</button>
             </form>
             <div class="emi-result-box">
-              <div>
-                <div class="emi-result-label">Estimated Monthly EMI</div>
-                <div class="emi-result-value" id="emi-monthly-output">₹ 0 / mo</div>
-                <div style="font-size:12px;color:var(--beyot-muted)" id="emi-loan-output"></div>
-              </div>
+              <div class="emi-result-label">Estimated Monthly EMI</div>
+              <div class="emi-result-value" id="emi-monthly-output">₹ 0 / mo</div>
+              <div style="font-size:12px;color:var(--beyot-muted)" id="emi-loan-output"></div>
             </div>
           </div>
         </aside>
@@ -831,22 +921,17 @@
   function initGalleryPage() {
     const grid = document.getElementById('gallery-grid');
     if (!grid) return;
-
     function render(cat) {
       const items = cat === 'All' ? DATA.gallery : DATA.gallery.filter(g => g.category === cat);
       grid.innerHTML = items
         .map(g => `
           <div class="gallery-item" data-img="${g.image}" data-title="${g.title}">
             <img src="${g.image}" alt="${g.title}" loading="lazy" />
-            <div class="gallery-caption">
-              <span>${g.category}</span>
-              <h4>${g.title}</h4>
-            </div>
+            <div class="gallery-caption"><span>${g.category}</span><h4>${g.title}</h4></div>
           </div>
         `)
         .join('');
     }
-
     document.querySelectorAll('#gallery-filters .filter-tab-btn').forEach(btn => {
       btn.addEventListener('click', () => {
         document.querySelectorAll('#gallery-filters .filter-tab-btn').forEach(b => b.classList.remove('active'));
@@ -854,7 +939,6 @@
         render(btn.getAttribute('data-cat'));
       });
     });
-
     const lightbox = document.getElementById('lightbox-modal');
     const lbImg = document.getElementById('lightbox-img');
     const lbCaption = document.getElementById('lightbox-caption');
@@ -867,7 +951,6 @@
     });
     document.getElementById('lightbox-close')?.addEventListener('click', () => lightbox?.classList.remove('open'));
     lightbox?.addEventListener('click', e => { if (e.target === lightbox) lightbox.classList.remove('open'); });
-
     render('All');
   }
 
@@ -886,7 +969,6 @@
         contactForm.reset();
       });
     }
-
     const submitPropForm = document.getElementById('submit-property-form');
     if (submitPropForm) {
       submitPropForm.addEventListener('submit', e => {
@@ -894,6 +976,20 @@
         document.getElementById('submit-property-alert')?.classList.add('show');
         submitPropForm.reset();
       });
+    }
+  }
+
+  function initRevealObserver() {
+    const els = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver(entries => {
+        entries.forEach(en => {
+          if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+        });
+      }, { threshold: 0.1 });
+      els.forEach(el => io.observe(el));
+    } else {
+      els.forEach(el => el.classList.add('in'));
     }
   }
 
@@ -907,6 +1003,6 @@
     initPropertyDetailsPage();
     initGalleryPage();
     initForms();
+    initRevealObserver();
   });
 })();
-

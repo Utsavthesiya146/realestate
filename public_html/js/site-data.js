@@ -1,23 +1,18 @@
 /**
- * Namma Bhoomi Properties — Centralized Content, Services & Property Data
- *
- * NOTE FOR TEAM / CLIENT UPDATES:
- * - Authentic company details, logo, phone, email, address & services migrated from
- *   https://nammabhoomiproperties.com into the Beyot Real Estate Theme architecture.
- * - Placeholder listings & editorial copy replace the old Divi dummy Lorem Ipsum text.
- * - To add/update the 2 highlighted services or any property listings, simply edit the
- *   `services` or `properties` arrays below; all pages update automatically.
+ * Namma Bhoomi Properties — Flagship Centralized Data & Services Config
+ * Fuses Beyot Real Estate Architecture with Construction & Property Management.
  */
 
 window.NAMMA_BHOOMI_DATA = {
   company: {
     name: 'Namma Bhoomi Properties',
     shortName: 'Namma Bhoomi',
-    tagline: 'Trusted Real Estate & Property Consultants in Bengaluru',
+    tagline: 'Real Estate, Construction & Property Management in Bengaluru',
     contactPerson: 'Mohan Kumar RA',
     addressLine1: 'Mohan Kumar RA, #36 Mathru Nilaya',
     addressLine2: '1st Main Road, Rajiv Gandhi Nagara, 5th Cross, Laggere, Bangalore - 560 058',
     fullAddress: 'Mohan Kumar RA, #36 Mathru Nilaya, 1st Main Road, Rajiv Gandhi Nagara, 5th Cross, Laggere, Bangalore - 560 058.',
+    hours: 'Mon - Sat: 9:30 AM - 7:00 PM',
     phone: '+91-98459-45381',
     phoneHref: 'tel:+919845945381',
     whatsapp: '919845945381',
@@ -31,60 +26,87 @@ window.NAMMA_BHOOMI_DATA = {
   heroSlides: [
     {
       id: 'prop-1',
-      status: 'For Sale',
-      label: 'Featured',
-      locality: 'Rajiv Gandhi Nagara, Laggere, Bengaluru',
-      title: 'Find Your Perfect Home in Bengaluru',
-      description: 'Explore thoughtfully curated independent homes, residential plots, and modern villas backed by transparent pricing and trusted local guidance.',
+      status: 'Real Estate • Build • Manage',
+      label: 'Flagship',
+      locality: 'Laggere & Greater Bengaluru',
+      title: 'We Build It Right. Find It Smart. Manage It End-to-End.',
+      description: 'From clear-title Bengaluru homes and commercial spaces to turnkey residential construction and stress-free NRI property management — one trusted local team.',
       price: '₹ 1,15,00,000',
-      priceNote: '4 BHK Luxury Villa',
+      priceNote: 'Featured 4 BHK Villa • Free Site Visit',
       area: '2,400 Sq Ft',
       beds: '4 Beds',
       baths: '4 Baths',
       parking: '2 Cars',
       image: 'assets/images/hero-villa-1.jpg',
-      ctaText: 'View Property',
-      ctaHref: 'property-details.html?id=nb-laggere-villa'
+      ctaText: 'Explore Properties',
+      ctaHref: 'properties.html',
+      secondaryText: 'Our Services',
+      secondaryHref: 'services.html'
     },
     {
       id: 'prop-2',
-      status: 'Commercial',
-      label: 'Prime Location',
-      locality: 'Peenya & Rajajinagar Corridor, Bengaluru',
-      title: 'High-Growth Commercial Properties',
-      description: 'Strategic office suites, retail showrooms, and commercial plots engineered for steady rental yields and long-term capital appreciation.',
-      price: '₹ 2,40,00,000',
-      priceNote: 'Commercial Space',
-      area: '4,200 Sq Ft',
-      beds: '6 Cabins',
-      baths: '4 Restrooms',
-      parking: '6 Bays',
-      image: 'assets/images/hero-commercial-3.jpg',
-      ctaText: 'Explore Commercial',
-      ctaHref: 'properties.html?status=Commercial'
+      status: 'Turnkey Construction',
+      label: '01 · Construction',
+      locality: 'Bengaluru Residential & Commercial',
+      title: 'From Empty Plot to Handover — Built on Schedule.',
+      description: 'Independent houses, duplex villas, rental floors, and commercial spaces built with itemised BOQs, branded steel & cement, and daily engineer supervision.',
+      price: 'From ₹ 1,750 / Sq Ft',
+      priceNote: 'Itemised BOQ & Stage Payments',
+      area: 'G to G+3 Builds',
+      beds: 'Vastu Ready',
+      baths: 'BBMP Guidance',
+      parking: 'Stage QC',
+      image: 'assets/images/bengaluru-construction.jpg',
+      ctaText: 'Construction Services',
+      ctaHref: 'services.html#construction-detail',
+      secondaryText: 'Estimate Cost',
+      secondaryHref: '#calculators'
     },
     {
       id: 'prop-3',
-      status: 'Seller Service',
-      label: 'Free Appraisal',
-      locality: 'Across West, North & Central Bengaluru',
-      title: 'List Your Property & Let Us Do the Rest',
-      description: 'Get a free property appraisal, zero hidden fees, and verified buyer outreach handled end-to-end by Mohan Kumar RA and our dedicated consultants.',
-      price: 'Free Valuation',
-      priceNote: 'Zero Hidden Fees',
-      area: 'All Property Types',
-      beds: 'Verified Buyers',
-      baths: 'Legal Guidance',
-      parking: 'Fast Closing',
+      status: 'Property Management',
+      label: '02 · Management',
+      locality: 'Ideal for Bengaluru & NRI Owners',
+      title: 'Verified Tenants, Timely Rent & Zero Headaches.',
+      description: 'Complete tenant onboarding, rent collection, preventive repairs, periodic photo inspection reports, and Khata/tax support from our Laggere office.',
+      price: '100% Transparent',
+      priceNote: 'Monthly Statements & Photo Reports',
+      area: 'Homes & Rentals',
+      beds: 'ID Verified',
+      baths: 'Rent Tracking',
+      parking: 'NRI Care',
       image: 'assets/images/hero-villa-2.jpg',
-      ctaText: 'List Your Property',
-      ctaHref: 'submit-property.html'
+      ctaText: 'Property Management',
+      ctaHref: 'services.html#management-detail',
+      secondaryText: 'Book Inspection',
+      secondaryHref: 'contact-us.html?intent=Property+Management'
+    }
+  ],
+
+  flagshipDivisions: [
+    {
+      code: '01 · CONSTRUCTION',
+      title: 'Turnkey Construction',
+      summary: 'Independent houses, duplex villas, rental buildings, renovations, and commercial spaces built turnkey with clear itemised costs and engineers on site daily.',
+      tags: ['Independent Homes', 'Rental Floors', 'Commercial Builds', 'Renovation & Interiors'],
+      image: 'assets/images/bengaluru-construction.jpg',
+      ctaText: 'Explore Construction',
+      ctaHref: 'services.html#construction-detail'
+    },
+    {
+      code: '02 · PROPERTY MANAGEMENT',
+      title: 'Property Management',
+      summary: 'We find verified tenants, execute proper agreements, collect rent on time, handle plumbing/electrical repairs, and send regular inspection reports.',
+      tags: ['Tenant Screening', 'Rent Collection', 'Maintenance & Repairs', 'NRI Property Care'],
+      image: 'assets/images/hero-villa-2.jpg',
+      ctaText: 'Explore Management',
+      ctaHref: 'services.html#management-detail'
     }
   ],
 
   /**
-   * CORE SERVICES — Migrated from https://nammabhoomiproperties.com
-   * Easily add, reorder, or customize any service entry right here.
+   * COMPLETE SERVICES DIRECTORY (8 Services)
+   * Includes migrated services + Construction & Property Management added per team update.
    */
   services: [
     {
@@ -144,8 +166,8 @@ window.NAMMA_BHOOMI_DATA = {
         'Transparent per-sq-ft material & milestone tracking',
         'Vastu-compliant designs, BBMP approvals & site supervision'
       ],
-      ctaText: 'Request Construction Quote',
-      ctaHref: 'contact-us.html?intent=Construction'
+      ctaText: 'Explore Construction',
+      ctaHref: 'services.html#construction-detail'
     },
     {
       id: 'property-management',
@@ -159,8 +181,8 @@ window.NAMMA_BHOOMI_DATA = {
         'Periodic site inspections & preventive maintenance',
         'Utility coordination, property tax & Khata upkeep'
       ],
-      ctaText: 'Manage My Property',
-      ctaHref: 'contact-us.html?intent=Management'
+      ctaText: 'Explore Management',
+      ctaHref: 'services.html#management-detail'
     },
     {
       id: 'free-property-appraisals',
@@ -209,6 +231,52 @@ window.NAMMA_BHOOMI_DATA = {
     }
   ],
 
+  trustStrip: [
+    {
+      icon: 'chart',
+      title: 'Transparent Pricing',
+      description: 'Itemised BOQ estimates, stage-wise payments, and zero hidden brokerage charges.'
+    },
+    {
+      icon: 'shield',
+      title: 'Quality You Can Check',
+      description: 'Branded cement & steel, clear title checks, and stage-wise engineering audits.'
+    },
+    {
+      icon: 'clipboard',
+      title: 'On-Time Handover',
+      description: 'Written build schedules and regular photo updates from foundation to keys.'
+    },
+    {
+      icon: 'home',
+      title: 'One Point of Contact',
+      description: 'One trusted Laggere team to buy, build, renovate, rent, and manage.'
+    }
+  ],
+
+  processSteps: [
+    {
+      num: '01',
+      title: 'Consult & Site Visit',
+      description: 'We visit your plot or property in Bengaluru, inspect documents and bye-laws, and understand your exact budget.'
+    },
+    {
+      num: '02',
+      title: 'Plan & Itemised Quote',
+      description: 'Receive clear floor plans, BOQs, valuation benchmarks, or a tailored property management scope with zero hidden fees.'
+    },
+    {
+      num: '03',
+      title: 'Execute & Photo Updates',
+      description: 'Daily engineer supervision or vetted tenant onboarding with transparent quality checks and WhatsApp photo progress.'
+    },
+    {
+      num: '04',
+      title: 'Handover & Ongoing Care',
+      description: 'Keys, completion documents, or monthly rent statements delivered cleanly — backed by long-term maintenance support.'
+    }
+  ],
+
   pillars: [
     {
       step: '01',
@@ -220,14 +288,14 @@ window.NAMMA_BHOOMI_DATA = {
     {
       step: '02',
       title: 'We Work With Your Budget',
-      description: 'Whether buying your first home, upgrading to a spacious duplex, or investing in commercial space, we structure options around real financial comfort.',
+      description: 'Whether buying your first home, building a duplex, or investing in commercial space, we structure options around real financial comfort.',
       ctaText: 'Find an Advisor',
       ctaHref: 'team.html'
     },
     {
       step: '03',
       title: 'List Your Property & Let Us Do the Rest',
-      description: 'From valuation and photography to scheduling qualified visits and closing paperwork, our team handles the heavy lifting for property owners.',
+      description: 'From valuation and photography to scheduling qualified visits and managing tenants, our team handles everything for owners.',
       ctaText: 'Register for Free',
       ctaHref: 'submit-property.html'
     }
@@ -237,7 +305,7 @@ window.NAMMA_BHOOMI_DATA = {
     {
       icon: 'shield',
       title: 'No Hidden Fees',
-      description: 'Complete transparency on property pricing, brokerage terms, and registration costs right from day one.'
+      description: 'Complete transparency on pricing, construction BOQs, brokerage terms, and registration costs from day one.'
     },
     {
       icon: 'chart',
@@ -247,12 +315,12 @@ window.NAMMA_BHOOMI_DATA = {
     {
       icon: 'check',
       title: 'Verified Local Listings',
-      description: 'Every featured listing is reviewed for title clarity, accessibility, and neighborhood infrastructure.'
+      description: 'Every featured listing is reviewed for title clarity, BBMP/BDA compliance, and neighborhood access.'
     },
     {
       icon: 'search',
-      title: 'Browse For Free',
-      description: 'Explore curated residential homes, apartments, plots, and commercial listings online with zero sign-up barriers.'
+      title: 'Build & Manage Under One Roof',
+      description: 'Browse homes free, construct turnkey, and hand over ongoing tenant & NRI upkeep to one dependable team.'
     }
   ],
 
@@ -618,9 +686,9 @@ window.NAMMA_BHOOMI_DATA = {
     {
       name: 'Mohan Kumar RA',
       role: 'Founder & Principal Consultant',
-      specialty: 'Residential Homes & BDA/BBMP Plots',
+      specialty: 'Residential Homes, Construction & BDA Plots',
       experience: '12+ Years in Bengaluru Real Estate',
-      bio: 'Guiding families and property owners across Laggere, Rajajinagar, and West Bengaluru with honest appraisals, clear-title properties, and transparent negotiation.',
+      bio: 'Leading Namma Bhoomi Properties from Laggere with honest appraisals, turnkey home construction oversight, and clear-title advisory.',
       phone: '+91-98459-45381',
       email: 'info@nammabhoomiproperties.com',
       image: 'assets/images/agent-1.jpg'
@@ -637,20 +705,20 @@ window.NAMMA_BHOOMI_DATA = {
     },
     {
       name: 'Raghavendra Gowda',
-      role: 'Commercial Properties Lead',
-      specialty: 'Commercial Spaces & Investments',
+      role: 'Commercial & Construction Lead',
+      specialty: 'Commercial Spaces & Turnkey Projects',
       experience: '10+ Years Experience',
-      bio: 'Advises business owners and investors on high-yield office spaces, showrooms, and commercial corridors in Bengaluru.',
+      bio: 'Advises business owners and investors on high-yield office floors, retail spaces, and commercial building execution.',
       phone: '+91-98459-45381',
       email: 'info@nammabhoomiproperties.com',
       image: 'assets/images/agent-3.jpg'
     },
     {
       name: 'Suresh Kulkarni',
-      role: 'Listing & Documentation Specialist',
-      specialty: 'Property Appraisals & Title Support',
+      role: 'Property Management & Legal Lead',
+      specialty: 'Tenant Care, NRI Support & Khata Docs',
       experience: '9+ Years Experience',
-      bio: 'Oversees owner property onboarding, market valuation benchmarks, Khata checks, and seamless registration coordination.',
+      bio: 'Oversees tenant verification, monthly rent statements, preventive maintenance, and smooth Sub-Registrar documentation.',
       phone: '+91-98459-45381',
       email: 'info@nammabhoomiproperties.com',
       image: 'assets/images/agent-4.jpg'
@@ -664,18 +732,76 @@ window.NAMMA_BHOOMI_DATA = {
       role: 'Industry Recognition'
     },
     {
-      quote: 'Mohan Kumar RA and his team helped our family find a clear-title residential home near Laggere with zero hidden charges and smooth documentation.',
+      quote: 'Mohan Kumar RA and his team built our G+2 home near Laggere with daily engineer checks and transparent stage billing — zero surprises.',
       author: 'Prakash & Anitha Nair',
-      role: 'Homebuyers, Laggere Bengaluru'
+      role: 'Homeowners, Laggere Bengaluru'
     },
     {
-      quote: 'We listed our commercial property through Namma Bhoomi Properties and closed with a verified buyer faster than expected after their free market appraisal.',
+      quote: 'As an NRI owner living abroad, Namma Bhoomi handles our tenants, repairs, and monthly rent updates seamlessly on WhatsApp.',
       author: 'Venkatesh Murthy',
-      role: 'Property Owner, Peenya Corridor'
+      role: 'NRI Property Owner, Rajajinagar'
+    }
+  ],
+
+  ownerGuides: [
+    {
+      tag: 'Construction Guide',
+      meta: 'Bengaluru Home Builders • 4 Min Read',
+      title: 'How Turnkey Construction Cost & Stage Payments Work in Bengaluru',
+      summary: 'Learn how per-square-foot BOQs cover foundation, steel, concrete curing, electrical, and finishing without mid-project surprises.',
+      image: 'assets/images/bengaluru-construction.jpg',
+      ctaText: 'Estimate Your Build',
+      ctaHref: '#calculators'
+    },
+    {
+      tag: 'NRI & Landlord Care',
+      meta: 'Property Management • 3 Min Read',
+      title: 'Tenant Screening, Police Verification & Monthly Upkeep Checklist',
+      summary: 'Protect your rental property with proper agreements, move-in photo inventories, and timely maintenance inspections.',
+      image: 'assets/images/hero-villa-2.jpg',
+      ctaText: 'Explore Management',
+      ctaHref: 'services.html#management-detail'
+    },
+    {
+      tag: 'Buyer Checklist',
+      meta: 'Title & Approvals • 5 Min Read',
+      title: 'BDA, BBMP A-Khata & EC Checks Before Paying a Token Advance',
+      summary: 'Essential documents every Bengaluru plot, villa, or commercial buyer should verify before signing a sale agreement.',
+      image: 'assets/images/bengaluru-plot.jpg',
+      ctaText: 'Talk To An Advisor',
+      ctaHref: 'contact-us.html?intent=Legal'
+    }
+  ],
+
+  faqs: [
+    {
+      q: 'How much does home construction cost per sq ft in Bengaluru?',
+      a: 'Standard residential construction typically starts around ₹1,750/sq ft, while premium and luxury turnkey packages range from ₹2,100 to ₹2,550+/sq ft depending on architectural design, elevation, and finishes. After a free site visit, we provide an itemised BOQ with exact material brands.'
+    },
+    {
+      q: 'How do payments work during turnkey construction?',
+      a: 'Payments are strictly linked to completed construction milestones — such as excavation/foundation, plinth beam, each roof slab, brickwork, plastering, and finishing. You only pay after inspecting completed stage work.'
+    },
+    {
+      q: 'Do you manage properties for NRI and out-of-station owners?',
+      a: 'Yes. We provide complete property management across Bengaluru including tenant finding, ID & employment verification, rental agreements, monthly rent tracking, plumbing/electrical repairs, property tax coordination, and periodic photo inspection reports.'
+    },
+    {
+      q: 'Do you charge hidden brokerage or appraisal fees?',
+      a: 'No. We offer free initial property appraisals and site consultations, with clear written brokerage, construction, or management terms shared upfront before any engagement.'
+    },
+    {
+      q: 'Can you help verify Khata, EC, and BBMP plan approvals?',
+      a: 'Yes. Our team assists with architectural/structural drawings, plan sanction guidance, Khata extract reviews, Encumbrance Certificate checks, and coordination up to registration.'
     }
   ],
 
   gallery: [
+    {
+      title: 'Turnkey Structural Construction — Bengaluru',
+      category: 'Construction',
+      image: 'assets/images/bengaluru-construction.jpg'
+    },
     {
       title: 'Modern Duplex Elevation — Laggere',
       category: 'Residential',
@@ -715,12 +841,6 @@ window.NAMMA_BHOOMI_DATA = {
       title: 'High-Rise Corporate Facade',
       category: 'Commercial',
       image: 'assets/images/property-glass-office.jpg'
-    },
-    {
-      title: 'Independent Family Villa',
-      category: 'Residential',
-      image: 'assets/images/property-independent-1.jpg'
     }
   ]
 };
-
