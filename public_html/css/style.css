@@ -1868,7 +1868,34 @@ textarea.form-control { height: auto; min-height: 118px; padding: 12px 14px; res
   font-size: 13px;
 }
 
-.footer-bottom-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+.footer-bottom-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px 18px; }
+
+.footer-credit {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  color: #C5C8DC;
+}
+
+.footer-heart {
+  color: #EE4B24;
+  display: inline-block;
+  flex-shrink: 0;
+  vertical-align: middle;
+}
+
+.footer-credit-link {
+  color: var(--beyot-amber);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(247, 168, 35, 0.35);
+}
+
+.footer-credit-link:hover {
+  color: #FFFFFF;
+  border-bottom-color: var(--beyot-accent);
+}
 
 /* Social Media Icons */
 .topbar-socials {
@@ -2008,6 +2035,7 @@ textarea.form-control { height: auto; min-height: 118px; padding: 12px 14px; res
   .form-grid-2,
   .footer-grid,
   .numbered-row { grid-template-columns: 1fr; }
+  .footer-bottom-inner { justify-content: center; text-align: center; padding-bottom: 18px; }
   .service-card { flex: 0 1 100%; }
   .property-card { padding: 12px 12px 0 12px; }
   .property-title { font-size: 16px; white-space: normal; line-height: 1.35; }
