@@ -133,6 +133,36 @@ window.NAMMA_BHOOMI_DATA = {
       ctaHref: 'submit-property.html'
     },
     {
+      id: 'construction',
+      featured: true,
+      badge: 'Core Service',
+      icon: 'construction',
+      title: 'Construction',
+      summary: 'Turnkey residential and commercial building construction across Bengaluru — from architectural planning and structural execution to quality finishing.',
+      points: [
+        'Custom independent homes, duplexes & commercial builds',
+        'Transparent per-sq-ft material & milestone tracking',
+        'Vastu-compliant designs, BBMP approvals & site supervision'
+      ],
+      ctaText: 'Request Construction Quote',
+      ctaHref: 'contact-us.html?intent=Construction'
+    },
+    {
+      id: 'property-management',
+      featured: true,
+      badge: 'Core Service',
+      icon: 'management',
+      title: 'Property Management',
+      summary: 'Dedicated end-to-end management for residential homes, apartments, and commercial assets — ideal for Bengaluru and NRI property owners.',
+      points: [
+        'Tenant screening, rent collection & lease renewals',
+        'Periodic site inspections & preventive maintenance',
+        'Utility coordination, property tax & Khata upkeep'
+      ],
+      ctaText: 'Manage My Property',
+      ctaHref: 'contact-us.html?intent=Management'
+    },
+    {
       id: 'free-property-appraisals',
       featured: false,
       badge: 'Advisory Service',
